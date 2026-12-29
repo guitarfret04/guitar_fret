@@ -1,0 +1,4778 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#140f0c" />
+  <meta name="description" content="Guitar Fret: Diccionario visual e interactivo de acordes en guitarra con sistema CAGED, 36 acordes, 195 digitaciones, sonido real de guitarra acústica, clásica y eléctrica, afinador y progresiones." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Guitar Fret — Diccionario Visual de Acordes en Guitarra" />
+  <meta property="og:description" content="Explora y escucha los 6 apartados de acordes CAGED en guitarra con sonido real, mástil completo 0–15, afinador estándar y practicador de progresiones. Compatible con PC y celular." />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Guitar Fret — Diccionario Visual de Acordes en Guitarra" />
+  <meta name="twitter:description" content="Diccionario interactivo de guitarra CAGED con sonido real para PC y celular." />
+  <title>Guitar Fret — Diccionario Visual de Acordes en Guitarra</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%20%3Cdefs%3E%20%3CradialGradient%20id%3D%22wood%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2250%25%22%3E%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23090705%22%2F%3E%20%3Cstop%20offset%3D%2244%25%22%20stop-color%3D%22%23140d09%22%2F%3E%20%3Cstop%20offset%3D%2248%25%22%20stop-color%3D%22%23e5a145%22%2F%3E%20%3Cstop%20offset%3D%2258%25%22%20stop-color%3D%22%234e2e1a%22%2F%3E%20%3Cstop%20offset%3D%2268%25%22%20stop-color%3D%22%23c98033%22%2F%3E%20%3Cstop%20offset%3D%2276%25%22%20stop-color%3D%22%232c190f%22%2F%3E%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23170f0a%22%2F%3E%20%3C%2FradialGradient%3E%20%3C%2Fdefs%3E%20%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%23160f0b%22%2F%3E%20%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2227%22%20fill%3D%22url(%23wood)%22%20stroke%3D%22%23f7be6d%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%221.5%22%2F%3E%20%3Cg%20stroke%3D%22%23f7d49c%22%20stroke-opacity%3D%220.72%22%20stroke-width%3D%221.4%22%20transform%3D%22rotate(-18%2032%2032)%22%3E%20%3Cline%20x1%3D%2222%22%20y1%3D%226%22%20x2%3D%2222%22%20y2%3D%2258%22%2F%3E%20%3Cline%20x1%3D%2226%22%20y1%3D%226%22%20x2%3D%2226%22%20y2%3D%2258%22%2F%3E%20%3Cline%20x1%3D%2230%22%20y1%3D%226%22%20x2%3D%2230%22%20y2%3D%2258%22%2F%3E%20%3Cline%20x1%3D%2234%22%20y1%3D%226%22%20x2%3D%2234%22%20y2%3D%2258%22%2F%3E%20%3Cline%20x1%3D%2238%22%20y1%3D%226%22%20x2%3D%2238%22%20y2%3D%2258%22%2F%3E%20%3Cline%20x1%3D%2242%22%20y1%3D%226%22%20x2%3D%2242%22%20y2%3D%2258%22%2F%3E%20%3C%2Fg%3E%20%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%228.5%22%20fill%3D%22%232563eb%22%20stroke%3D%22%2393c5fd%22%20stroke-width%3D%222%22%2F%3E%20%3C%2Fsvg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+/* ==========================================================================
+   Diccionario Visual de Acordes en Guitarra — Estilo Luthier / Acústico
+   ========================================================================== */
+
+:root {
+  --bg-deep: #110c09;
+  --bg-wood: #1b130f;
+  --bg-card: #241a14;
+  --bg-card-hover: #2d2119;
+  --bg-elevated: #31231b;
+  --border-wood: rgba(229, 174, 102, 0.16);
+  --border-strong: rgba(229, 174, 102, 0.34);
+
+  --text-ivory: #f8f1e7;
+  --text-warm: #cbbba8;
+  --text-muted: #9b8875;
+
+  --amber: #e5a145;
+  --amber-bright: #f7be6d;
+  --amber-deep: #b86c1c;
+  --bronze: #cd8e4d;
+
+  /* Colores fieles al PDF del diccionario */
+  --root-blue: #2563eb;
+  --root-blue-light: #3b82f6;
+  --note-dark: #151210;
+  --barre-grey: rgba(188, 180, 170, 0.55);
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --shadow-soft: 0 12px 32px rgba(0, 0, 0, 0.42);
+  --shadow-glow: 0 0 28px rgba(229, 161, 69, 0.16);
+
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background-color: var(--bg-deep);
+  color: var(--text-ivory);
+  line-height: 1.5;
+  min-height: 100vh;
+  overflow-x: hidden;
+  touch-action: manipulation;
+}
+
+/* Fondo sutil con textura de veta de madera y calidez de tapa de abeto */
+.wood-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 80% 55% at 15% 0%, rgba(229, 161, 69, 0.11), transparent 65%),
+    radial-gradient(ellipse 70% 50% at 90% 18%, rgba(37, 99, 235, 0.08), transparent 60%),
+    repeating-linear-gradient(
+      92deg,
+      rgba(255, 220, 175, 0.014) 0px,
+      rgba(255, 220, 175, 0.014) 2px,
+      transparent 2px,
+      transparent 16px
+    ),
+    linear-gradient(180deg, #16100c 0%, #100b08 100%);
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* ==========================================================================
+   HEADER
+   ========================================================================== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: rgba(20, 14, 11, 0.9);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--border-wood);
+}
+
+.header-inner {
+  max-width: 1520px;
+  margin: 0 auto;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+/* Emblema de boca acústica / roseta de guitarra */
+.rosette-emblem {
+  position: relative;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #080605 42%, #3f2818 44%, #a66931 58%, #3a2315 62%, #d99b4e 76%, #241710 80%);
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.8), 0 4px 14px rgba(0, 0, 0, 0.45);
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.rosette-hole {
+  position: absolute;
+  inset: 11px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #19120e, #060403 75%);
+  border: 1.5px solid rgba(247, 190, 109, 0.45);
+}
+
+.rosette-strings {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  gap: 3.5px;
+  transform: rotate(-18deg);
+}
+
+.rosette-strings i {
+  display: block;
+  width: 1px;
+  height: 100%;
+  background: linear-gradient(180deg, rgba(247, 212, 156, 0.2), rgba(247, 212, 156, 0.85), rgba(247, 212, 156, 0.2));
+}
+
+.brand-text h1 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.12rem, 2.2vw, 1.48rem);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--text-ivory);
+}
+
+.brand-text p {
+  margin: 2px 0 0;
+  font-size: 0.78rem;
+  color: var(--text-warm);
+}
+
+.header-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.control-pill-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.control-label {
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.segmented {
+  display: inline-flex;
+  background: var(--bg-deep);
+  border: 1px solid var(--border-wood);
+  border-radius: 999px;
+  padding: 3px;
+  gap: 2px;
+}
+
+.segmented.full-width {
+  display: flex;
+  width: 100%;
+  max-width: 100%;
+}
+
+.segmented.full-width button {
+  flex: 1;
+  min-width: 0;
+  padding: 6px 8px;
+  font-size: 0.74rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.segmented button {
+  border: 0;
+  background: transparent;
+  color: var(--text-warm);
+  font-family: inherit;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 6px 11px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.16s ease;
+  white-space: nowrap;
+}
+
+.segmented.compact button {
+  padding: 5px 9px;
+  font-size: 0.74rem;
+}
+
+.segmented button:hover {
+  color: var(--text-ivory);
+}
+
+.segmented button.active {
+  background: linear-gradient(135deg, var(--amber) 0%, var(--amber-deep) 100%);
+  color: #160e07;
+  box-shadow: 0 2px 8px rgba(229, 161, 69, 0.32);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-strong);
+  color: var(--text-ivory);
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 7px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+
+.btn-outline:hover {
+  background: rgba(229, 161, 69, 0.14);
+  border-color: var(--amber);
+}
+
+.badge-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 19px;
+  height: 19px;
+  padding: 0 5px;
+  border-radius: 999px;
+  background: var(--amber);
+  color: #160e07;
+  font-size: 0.72rem;
+  font-weight: 800;
+}
+
+/* ==========================================================================
+   MAIN STUDIO LAYOUT
+   ========================================================================== */
+.studio-layout {
+  max-width: 1520px;
+  margin: 0 auto;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 430px;
+  gap: 24px;
+  align-items: start;
+}
+
+.dictionary-pane {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  min-width: 0;
+}
+
+/* ==========================================================================
+   LEYENDA DEL DICCIONARIO
+   ========================================================================== */
+.legend-card {
+  background: linear-gradient(135deg, rgba(38, 27, 21, 0.96), rgba(27, 19, 15, 0.96));
+  border: 1px solid var(--border-wood);
+  border-radius: var(--radius-md);
+  padding: 14px 18px;
+  box-shadow: var(--shadow-soft);
+}
+
+.legend-items {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 22px;
+}
+
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.82rem;
+  color: var(--text-warm);
+}
+
+.leg-dot {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.65rem;
+  font-weight: 700;
+}
+
+.leg-dot.root {
+  background: var(--root-blue);
+  color: #fff;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.35);
+}
+
+.leg-dot.note {
+  background: #14110f;
+  color: #fff;
+  border: 1.5px solid rgba(255, 255, 255, 0.5);
+}
+
+.leg-dot.open {
+  background: transparent;
+  color: var(--text-ivory);
+  border: 2px solid var(--text-ivory);
+}
+
+.leg-x {
+  font-weight: 800;
+  font-size: 1.05rem;
+  color: #f87171;
+  width: 20px;
+  text-align: center;
+}
+
+.leg-barre {
+  display: inline-block;
+  width: 34px;
+  height: 10px;
+  border-radius: 999px;
+  background: var(--barre-grey);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.leg-fret {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 0.82rem;
+  padding: 2px 7px;
+  border-radius: 6px;
+  background: rgba(229, 161, 69, 0.16);
+  color: var(--amber-bright);
+  border: 1px solid rgba(229, 161, 69, 0.3);
+}
+
+.legend-strings-note {
+  margin: 10px 0 0;
+  padding-top: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.legend-strings-note strong {
+  color: var(--amber-bright);
+}
+
+/* ==========================================================================
+   FILTROS Y BÚSQUEDA
+   ========================================================================== */
+.filters-panel {
+  background: var(--bg-card);
+  border: 1px solid var(--border-wood);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.search-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.search-box {
+  position: relative;
+  flex: 1;
+  display: flex;
+  align-items: center;
+}
+
+.search-icon {
+  position: absolute;
+  left: 13px;
+  width: 17px;
+  height: 17px;
+  color: var(--text-muted);
+  pointer-events: none;
+}
+
+.search-box input {
+  width: 100%;
+  background: var(--bg-deep);
+  border: 1px solid var(--border-wood);
+  border-radius: 12px;
+  padding: 10px 36px 10px 38px;
+  color: var(--text-ivory);
+  font-family: inherit;
+  font-size: 0.9rem;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.search-box input:focus {
+  border-color: var(--amber);
+  box-shadow: 0 0 0 3px rgba(229, 161, 69, 0.15);
+}
+
+.clear-btn {
+  position: absolute;
+  right: 10px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 0;
+  color: var(--text-warm);
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 0.75rem;
+}
+
+.results-counter {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--amber-bright);
+  white-space: nowrap;
+  padding: 6px 12px;
+  background: rgba(229, 161, 69, 0.1);
+  border-radius: 999px;
+  border: 1px solid rgba(229, 161, 69, 0.22);
+}
+
+.filter-strip {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 2px;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.filter-strip::-webkit-scrollbar {
+  display: none;
+}
+
+.filter-chip {
+  flex-shrink: 0;
+  background: var(--bg-deep);
+  border: 1px solid var(--border-wood);
+  color: var(--text-warm);
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 8px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.filter-chip:hover {
+  border-color: var(--amber);
+  color: var(--text-ivory);
+}
+
+.filter-chip.active {
+  background: linear-gradient(135deg, var(--amber) 0%, var(--amber-deep) 100%);
+  color: #160e07;
+  border-color: transparent;
+}
+
+.subfilters-row {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 8px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.subfilter-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.subfilter-label {
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  min-width: 92px;
+}
+
+.mini-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.mini-chip {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  color: var(--text-warm);
+  font-family: inherit;
+  font-size: 0.76rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.14s ease;
+}
+
+.mini-chip:hover {
+  border-color: var(--amber);
+  color: var(--text-ivory);
+}
+
+.mini-chip.active {
+  background: rgba(37, 99, 235, 0.25);
+  border-color: var(--root-blue-light);
+  color: #dbeafe;
+}
+
+/* ==========================================================================
+   SECCIONES Y FILAS DE ACORDES (6 APARTADOS)
+   ========================================================================== */
+.dictionary-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.chord-section {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.section-banner {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 0 4px 10px;
+  border-bottom: 2px solid var(--border-strong);
+}
+
+.section-banner h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.15rem, 2.2vw, 1.45rem);
+  color: var(--amber-bright);
+}
+
+.section-banner p {
+  margin: 3px 0 0;
+  font-size: 0.84rem;
+  color: var(--text-warm);
+}
+
+.section-formula {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border-wood);
+  color: var(--text-ivory);
+}
+
+.chord-row-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-wood);
+  border-radius: var(--radius-md);
+  padding: 12px;
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr);
+  gap: 12px;
+  align-items: stretch;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+.chord-row-meta {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 6px 10px 6px 4px;
+  border-right: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.chord-row-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  line-height: 1.15;
+  color: var(--text-ivory);
+}
+
+.chord-row-alt {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--amber-bright);
+  margin-top: 2px;
+}
+
+.chord-row-cipher {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+.chord-row-notes {
+  font-size: 0.75rem;
+  color: var(--text-warm);
+  line-height: 1.35;
+}
+
+.btn-quick-hear {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 7px 10px;
+  border-radius: 10px;
+  border: 1px solid rgba(229, 161, 69, 0.32);
+  background: rgba(229, 161, 69, 0.1);
+  color: var(--amber-bright);
+  font-family: inherit;
+  font-size: 0.74rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.btn-quick-hear:hover {
+  background: var(--amber);
+  color: #160e07;
+}
+
+.voicings-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 8px;
+}
+
+@media (max-width: 1380px) {
+  .voicings-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.voicing-card {
+  position: relative;
+  background: linear-gradient(180deg, rgba(25, 18, 14, 0.92), rgba(18, 13, 10, 0.96));
+  border: 1px solid rgba(229, 174, 102, 0.13);
+  border-radius: 12px;
+  padding: 8px 6px 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  transition: transform 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease, background 0.14s ease;
+  text-align: center;
+}
+
+.voicing-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(229, 161, 69, 0.45);
+  background: linear-gradient(180deg, rgba(39, 28, 21, 0.98), rgba(24, 17, 13, 0.98));
+}
+
+.voicing-card.active {
+  border-color: var(--amber-bright);
+  box-shadow: 0 0 0 2px rgba(229, 161, 69, 0.3), 0 8px 20px rgba(0, 0, 0, 0.45);
+  background: linear-gradient(180deg, rgba(49, 34, 24, 1), rgba(27, 19, 14, 1));
+}
+
+.voicing-card.playing {
+  box-shadow: 0 0 0 2px var(--root-blue-light), 0 0 20px rgba(59, 130, 246, 0.35);
+}
+
+.voicing-card-head {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+  padding: 0 2px;
+}
+
+.voicing-shape-name {
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: var(--text-warm);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.voicing-card.active .voicing-shape-name {
+  color: var(--amber-bright);
+}
+
+.voicing-mini-actions {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  flex-shrink: 0;
+}
+
+.mini-icon-btn {
+  width: 20px;
+  height: 20px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text-ivory);
+  font-size: 0.64rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+  transition: all 0.12s ease;
+}
+
+.mini-icon-btn:hover {
+  background: var(--amber);
+  color: #160e07;
+  border-color: var(--amber);
+}
+
+.voicing-svg-box {
+  width: 100%;
+  max-width: 124px;
+}
+
+.voicing-svg-box svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.voicing-frets-code {
+  font-family: var(--font-mono);
+  font-size: 0.63rem;
+  color: var(--text-muted);
+  letter-spacing: -0.04em;
+  white-space: nowrap;
+}
+
+.voicing-empty {
+  border: 1px dashed rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255, 255, 255, 0.22);
+  font-size: 1.1rem;
+  min-height: 112px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 46px 20px;
+  background: var(--bg-card);
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-md);
+  color: var(--text-warm);
+}
+
+/* ==========================================================================
+   ESCENARIO INTERACTIVO DE GUITARRA (COLUMNA DERECHA STICKY EN PC)
+   ========================================================================== */
+.stage-pane {
+  position: sticky;
+  top: calc(var(--header-height, 80px) + 14px);
+  max-height: calc(100vh - var(--header-height, 80px) - 24px);
+  overflow-y: auto;
+  scrollbar-width: thin;
+}
+
+.stage-backdrop {
+  display: none;
+}
+
+.stage-mobile-handle {
+  display: none;
+}
+
+.stage-card {
+  background:
+    radial-gradient(circle at 50% 34%, rgba(229, 161, 69, 0.07), transparent 56%),
+    linear-gradient(175deg, #271b14 0%, #19110c 100%);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  padding: 18px;
+  box-shadow: var(--shadow-soft), var(--shadow-glow);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.stage-card > * {
+  flex-shrink: 0;
+}
+
+.stage-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.stage-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+
+.shape-pill {
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(229, 161, 69, 0.18);
+  color: var(--amber-bright);
+  border: 1px solid rgba(229, 161, 69, 0.35);
+}
+
+.quality-pill {
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(37, 99, 235, 0.2);
+  color: #bfdbfe;
+  border: 1px solid rgba(59, 130, 246, 0.35);
+}
+
+.stage-chord-name {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.7rem;
+  line-height: 1.1;
+  color: var(--text-ivory);
+}
+
+.stage-chord-name .en-sub {
+  font-family: var(--font-mono);
+  font-size: 0.95rem;
+  color: var(--amber-bright);
+  margin-left: 6px;
+  font-weight: 600;
+}
+
+.stage-chord-notes {
+  margin: 4px 0 0;
+  font-size: 0.82rem;
+  color: var(--text-warm);
+}
+
+.stage-tab-code {
+  text-align: right;
+  background: rgba(0, 0, 0, 0.34);
+  border: 1px solid var(--border-wood);
+  border-radius: 10px;
+  padding: 6px 10px;
+  flex-shrink: 0;
+}
+
+.stage-tab-code .tab-label {
+  display: block;
+  font-size: 0.66rem;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  letter-spacing: 0.05em;
+}
+
+.stage-tab-code code {
+  font-family: var(--font-mono);
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--amber-bright);
+}
+
+.guitar-visual-box {
+  position: relative;
+  background: linear-gradient(180deg, #17100c 0%, #110b08 100%);
+  border: 1px solid rgba(229, 174, 102, 0.2);
+  border-radius: var(--radius-md);
+  padding: 12px 10px 10px;
+  overflow: hidden;
+}
+
+/* Boca acústica sutil decorativa detrás del diapasón */
+.soundhole-glow {
+  position: absolute;
+  left: 50%;
+  top: 58%;
+  width: 210px;
+  height: 210px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(0, 0, 0, 0.8) 48%, rgba(229, 161, 69, 0.14) 52%, transparent 64%);
+  pointer-events: none;
+  opacity: 0.65;
+}
+
+.interactive-diagram-wrap {
+  position: relative;
+  z-index: 1;
+  max-width: 310px;
+  margin: 0 auto;
+}
+
+.interactive-diagram-wrap svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  user-select: none;
+}
+
+.full-neck-wrap {
+  position: relative;
+  z-index: 1;
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+
+.full-neck-wrap svg {
+  min-width: 540px;
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.pluck-feedback {
+  position: relative;
+  z-index: 1;
+  margin-top: 8px;
+  text-align: center;
+  font-size: 0.76rem;
+  color: var(--amber-bright);
+  background: rgba(229, 161, 69, 0.08);
+  border-radius: 8px;
+  padding: 5px 8px;
+  min-height: 28px;
+}
+
+/* Animación de vibración de cuerdas al sonar */
+@keyframes string-vibrate {
+  0% { transform: translateX(0); }
+  15% { transform: translateX(-2.2px); }
+  30% { transform: translateX(2.2px); }
+  45% { transform: translateX(-1.6px); }
+  60% { transform: translateX(1.6px); }
+  75% { transform: translateX(-0.8px); }
+  90% { transform: translateX(0.8px); }
+  100% { transform: translateX(0); }
+}
+
+@keyframes note-pulse {
+  0% { transform: scale(1); filter: drop-shadow(0 0 0 rgba(247, 190, 109, 0)); }
+  35% { transform: scale(1.16); filter: drop-shadow(0 0 10px rgba(247, 190, 109, 0.95)); }
+  100% { transform: scale(1); filter: drop-shadow(0 0 0 rgba(247, 190, 109, 0)); }
+}
+
+.svg-string-group .svg-string-line,
+.svg-string-group .svg-note-circle {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.svg-string-group.vibrating .svg-string-line {
+  animation: string-vibrate 0.36s ease-out;
+  stroke: #ffd58a !important;
+}
+
+.svg-string-group.vibrating .svg-note-circle {
+  animation: note-pulse 0.42s ease-out;
+}
+
+.svg-hit-area {
+  cursor: pointer;
+}
+
+/* Controles de reproducción */
+.amp-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.play-buttons-grid {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr 1.1fr 0.85fr;
+  gap: 8px;
+}
+
+.btn-strum {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  min-height: 48px;
+  padding: 7px 8px;
+  border-radius: 12px;
+  border: 1px solid var(--border-strong);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text-ivory);
+  font-family: inherit;
+  font-size: 0.74rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.14s ease;
+}
+
+.btn-strum .play-arrow {
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.btn-strum:hover {
+  background: rgba(229, 161, 69, 0.16);
+  border-color: var(--amber);
+}
+
+.btn-strum:active {
+  transform: scale(0.97);
+}
+
+.btn-strum.primary {
+  background: linear-gradient(135deg, #f3b558 0%, #c6761d 100%);
+  color: #160d05;
+  border-color: transparent;
+  box-shadow: 0 6px 18px rgba(229, 161, 69, 0.3);
+}
+
+.btn-strum.primary:hover {
+  filter: brightness(1.06);
+}
+
+.btn-strum.mute-btn:hover {
+  background: rgba(239, 68, 68, 0.18);
+  border-color: #f87171;
+  color: #fecaca;
+}
+
+.amp-knobs-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.knob-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.knob-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+}
+
+.volume-group {
+  flex: 1;
+  min-width: 125px;
+  justify-content: flex-end;
+}
+
+.volume-group input[type="range"] {
+  width: 96px;
+  accent-color: var(--amber);
+  cursor: pointer;
+}
+
+/* Desglose cuerda por cuerda */
+.string-breakdown {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 8px;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.breakdown-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.btn-add-prog-inline {
+  border: 1px solid rgba(229, 161, 69, 0.35);
+  background: rgba(229, 161, 69, 0.1);
+  color: var(--amber-bright);
+  font-family: inherit;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 4px 9px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.btn-add-prog-inline:hover {
+  background: var(--amber);
+  color: #160e07;
+}
+
+.string-pills {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.string-pill-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 3px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(0, 0, 0, 0.28);
+  color: var(--text-ivory);
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.12s ease;
+}
+
+.string-pill-btn:hover:not(:disabled) {
+  border-color: var(--amber);
+  transform: translateY(-1px);
+}
+
+.string-pill-btn.is-root {
+  border-color: rgba(59, 130, 246, 0.5);
+  background: rgba(37, 99, 235, 0.2);
+}
+
+.string-pill-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.string-pill-btn .sp-num {
+  font-size: 0.65rem;
+  color: var(--text-muted);
+}
+
+.string-pill-btn .sp-note {
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.string-pill-btn .sp-fret {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  color: var(--amber-bright);
+}
+
+.stage-caged-switcher {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-top: 8px;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.switcher-label {
+  font-size: 0.74rem;
+  color: var(--text-muted);
+}
+
+.caged-mini-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.caged-mini-tab {
+  border: 1px solid var(--border-wood);
+  background: rgba(0, 0, 0, 0.25);
+  color: var(--text-warm);
+  font-family: inherit;
+  font-size: 0.74rem;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.caged-mini-tab.active {
+  background: var(--amber);
+  color: #160e07;
+  border-color: var(--amber);
+}
+
+.stage-tip {
+  margin: 0;
+  font-size: 0.78rem;
+  color: #fde68a;
+  background: rgba(217, 119, 6, 0.14);
+  border: 1px solid rgba(217, 119, 6, 0.35);
+  border-radius: 10px;
+  padding: 8px 10px;
+}
+
+/* ==========================================================================
+   GUÍA FINAL (PÁGINA 6 DEL PDF)
+   ========================================================================== */
+.guide-footer-card {
+  background: linear-gradient(135deg, rgba(35, 25, 19, 0.96), rgba(23, 16, 12, 0.98));
+  border: 1px solid var(--border-wood);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  margin-top: 8px;
+}
+
+.guide-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--amber-bright);
+  background: rgba(229, 161, 69, 0.14);
+  padding: 3px 9px;
+  border-radius: 999px;
+  margin-bottom: 6px;
+}
+
+.guide-header h2 {
+  margin: 0 0 12px;
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+}
+
+.guide-list {
+  margin: 0;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: var(--text-warm);
+  font-size: 0.88rem;
+}
+
+.caged-explainer {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.caged-explainer h3 {
+  margin: 0 0 6px;
+  font-size: 1rem;
+  color: var(--amber-bright);
+}
+
+.caged-explainer p {
+  margin: 0;
+  font-size: 0.86rem;
+  color: var(--text-warm);
+}
+
+/* ==========================================================================
+   MODALES (AFINADOR Y PROGRESIONES)
+   ========================================================================== */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  background: rgba(8, 5, 3, 0.78);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.modal-panel {
+  width: 100%;
+  max-width: 560px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: linear-gradient(170deg, #271c15, #18110c);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.modal-panel.wide {
+  max-width: 780px;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.modal-header h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.28rem;
+}
+
+.modal-header p {
+  margin: 4px 0 0;
+  font-size: 0.84rem;
+  color: var(--text-warm);
+}
+
+.modal-close {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid var(--border-wood);
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text-ivory);
+  font-size: 0.95rem;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.tuner-strings-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.tuner-string-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 14px 10px;
+  border-radius: 14px;
+  border: 1px solid var(--border-strong);
+  background: rgba(0, 0, 0, 0.34);
+  color: var(--text-ivory);
+  cursor: pointer;
+  transition: all 0.14s ease;
+}
+
+.tuner-string-btn:hover,
+.tuner-string-btn.active {
+  border-color: var(--amber-bright);
+  background: rgba(229, 161, 69, 0.18);
+  transform: translateY(-2px);
+}
+
+.tuner-string-btn .ts-num {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+.tuner-string-btn .ts-note {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  color: var(--amber-bright);
+}
+
+.tuner-string-btn .ts-hz {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-warm);
+}
+
+.tuner-actions {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+}
+
+/* Progresiones */
+.prog-presets {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.preset-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.preset-chip {
+  border: 1px solid var(--border-wood);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text-ivory);
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 7px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.preset-chip:hover {
+  border-color: var(--amber);
+  background: rgba(229, 161, 69, 0.15);
+}
+
+.prog-sequence {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(135px, 1fr));
+  gap: 10px;
+  min-height: 92px;
+  padding: 12px;
+  border-radius: 14px;
+  background: rgba(0, 0, 0, 0.32);
+  border: 1px solid var(--border-wood);
+}
+
+.prog-item-card {
+  position: relative;
+  background: var(--bg-card);
+  border: 1px solid var(--border-wood);
+  border-radius: 12px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.prog-item-card.current-beat {
+  border-color: var(--amber-bright);
+  box-shadow: 0 0 0 2px rgba(229, 161, 69, 0.4), 0 0 18px rgba(229, 161, 69, 0.25);
+  background: #35251a;
+}
+
+.prog-item-remove {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 0;
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text-warm);
+  font-size: 0.68rem;
+  cursor: pointer;
+}
+
+.prog-item-card strong {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+}
+
+.prog-item-card span {
+  font-size: 0.72rem;
+  color: var(--amber-bright);
+}
+
+.prog-item-card code {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
+
+.prog-transport {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.prog-transport-left,
+.prog-transport-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.bpm-control {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8rem;
+  color: var(--text-warm);
+}
+
+.bpm-control select {
+  background: var(--bg-deep);
+  color: var(--text-ivory);
+  border: 1px solid var(--border-wood);
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-family: inherit;
+  font-size: 0.8rem;
+}
+
+.bpm-control input[type="range"] {
+  accent-color: var(--amber);
+}
+
+/* ==========================================================================
+   BARRA INFERIOR PARA CELULAR
+   ========================================================================== */
+.mobile-player-bar {
+  display: none;
+}
+
+/* ==========================================================================
+   RESPONSIVE: TABLET Y MÓVIL (< 1120px)
+   ========================================================================== */
+@media (max-width: 1120px) {
+  .studio-layout {
+    grid-template-columns: 1fr;
+    padding: 14px 14px 96px;
+  }
+
+  .chord-row-card {
+    grid-template-columns: 1fr;
+  }
+
+  .chord-row-meta {
+    flex-direction: row;
+    align-items: center;
+    border-right: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 0 0 10px;
+  }
+
+  .voicings-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  /* Escenario pasa a ser un drawer deslizable en móvil/tablet */
+  .stage-pane {
+    position: fixed;
+    inset: 0;
+    z-index: 65;
+    max-height: none;
+    overflow: visible;
+    pointer-events: none;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+  }
+
+  .stage-pane .stage-backdrop {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(6, 4, 3, 0.72);
+    backdrop-filter: blur(4px);
+    opacity: 0;
+    transition: opacity 0.22s ease;
+  }
+
+  .stage-pane .stage-card {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 620px;
+    max-height: 90vh;
+    overflow-y: auto;
+    border-radius: 22px 22px 0 0;
+    transform: translateY(104%);
+    transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+    padding-bottom: calc(20px + env(safe-area-inset-bottom));
+  }
+
+  .stage-pane.mobile-open {
+    pointer-events: auto;
+  }
+
+  .stage-pane.mobile-open .stage-backdrop {
+    opacity: 1;
+  }
+
+  .stage-pane.mobile-open .stage-card {
+    transform: translateY(0);
+  }
+
+  .stage-mobile-handle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    padding-bottom: 4px;
+  }
+
+  .handle-bar {
+    width: 44px;
+    height: 4px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.25);
+  }
+
+  .stage-close-btn {
+    position: absolute;
+    right: 0;
+    top: -4px;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 1px solid var(--border-wood);
+    background: rgba(255, 255, 255, 0.08);
+    color: var(--text-ivory);
+    font-size: 0.9rem;
+    cursor: pointer;
+  }
+
+  .mobile-player-bar {
+    position: fixed;
+    left: 12px;
+    right: 12px;
+    bottom: calc(10px + env(safe-area-inset-bottom));
+    z-index: 55;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    background: rgba(31, 22, 17, 0.96);
+    backdrop-filter: blur(12px);
+    border: 1px solid var(--border-strong);
+    border-radius: 16px;
+    padding: 9px 12px;
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.65);
+  }
+
+  .mobile-bar-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: transparent;
+    border: 0;
+    color: var(--text-ivory);
+    text-align: left;
+    font-family: inherit;
+    cursor: pointer;
+    min-width: 0;
+    flex: 1;
+  }
+
+  .mobile-bar-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--root-blue-light);
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.28);
+    flex-shrink: 0;
+  }
+
+  .mobile-bar-text {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+
+  .mobile-bar-text strong {
+    font-size: 0.9rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .mobile-bar-text span {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    color: var(--amber-bright);
+  }
+
+  .mobile-bar-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+  }
+
+  .mobile-play-btn {
+    min-height: 40px;
+    min-width: 42px;
+    padding: 0 12px;
+    border-radius: 12px;
+    border: 1px solid var(--border-strong);
+    background: rgba(255, 255, 255, 0.06);
+    color: var(--text-ivory);
+    font-family: inherit;
+    font-size: 0.85rem;
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  .mobile-play-btn.main {
+    background: linear-gradient(135deg, var(--amber) 0%, var(--amber-deep) 100%);
+    color: #160d05;
+    border-color: transparent;
+  }
+}
+
+@media (max-width: 600px) {
+  .header-inner {
+    padding: 10px 14px;
+    gap: 10px;
+  }
+
+  .header-controls {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .control-label {
+    display: none;
+  }
+
+  .voicings-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .tuner-strings-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .play-buttons-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .legend-items {
+    gap: 10px 14px;
+  }
+}
+
+</style>
+</head>
+<body>
+  <!-- Decoración sutil de veta de madera y boca acústica -->
+  <div class="wood-backdrop" aria-hidden="true"></div>
+
+  <!-- HEADER ESTUDIO DE GUITARRA -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="rosette-emblem" aria-hidden="true">
+          <span class="rosette-ring outer"></span>
+          <span class="rosette-ring inner"></span>
+          <span class="rosette-hole"></span>
+          <span class="rosette-strings">
+            <i></i><i></i><i></i><i></i><i></i><i></i>
+          </span>
+        </div>
+        <div class="brand-text">
+          <h1>Guitar Fret</h1>
+          <p>Diccionario Visual de Acordes · Sistema CAGED · 6 Apartados · Sonido Real</p>
+        </div>
+      </div>
+
+      <div class="header-controls">
+        <div class="control-pill-group" role="group" aria-label="Notación musical">
+          <span class="control-label">Notación</span>
+          <div class="segmented" id="notationToggle">
+            <button type="button" data-notation="es" class="active">Do Re Mi</button>
+            <button type="button" data-notation="en">C D E</button>
+            <button type="button" data-notation="both">Ambos</button>
+          </div>
+        </div>
+
+        <div class="control-pill-group" role="group" aria-label="Tipo de guitarra">
+          <span class="control-label">Guitarra</span>
+          <div class="segmented" id="toneToggle">
+            <button type="button" data-tone="acoustic" class="active">Acústica</button>
+            <button type="button" data-tone="nylon">Nylon</button>
+            <button type="button" data-tone="electric">Eléctrica</button>
+          </div>
+        </div>
+
+        <div class="header-actions">
+          <button type="button" class="btn-outline" id="openTunerBtn" title="Afinador de referencia estándar">
+            <span class="btn-icon">🎛️</span>
+            <span>Afinador</span>
+          </button>
+          <button type="button" class="btn-outline" id="openProgressionBtn" title="Practicador de progresiones">
+            <span class="btn-icon">🎼</span>
+            <span>Progresiones</span>
+            <span class="badge-count" id="progressionBadge">4</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="studio-layout">
+    <!-- COLUMNA IZQUIERDA: DICCIONARIO Y FILTROS -->
+    <section class="dictionary-pane" aria-label="Explorador de acordes">
+      <!-- Leyenda visual fiel al diccionario -->
+      <div class="legend-card">
+        <div class="legend-items">
+          <div class="legend-item">
+            <span class="leg-dot root">Do</span>
+            <span>Tónica (nota raíz)</span>
+          </div>
+          <div class="legend-item">
+            <span class="leg-dot note">Mi</span>
+            <span>Otra nota pisada</span>
+          </div>
+          <div class="legend-item">
+            <span class="leg-dot open">Sol</span>
+            <span>Al aire</span>
+          </div>
+          <div class="legend-item">
+            <span class="leg-x">×</span>
+            <span>No tocar</span>
+          </div>
+          <div class="legend-item">
+            <span class="leg-barre"></span>
+            <span>Cejilla</span>
+          </div>
+          <div class="legend-item">
+            <span class="leg-fret">5</span>
+            <span>Traste inicial</span>
+          </div>
+        </div>
+        <p class="legend-strings-note">
+          Cuerdas de izquierda a derecha: <strong>6ª (Mi grave), La, Re, Sol, Si y 1ª (Mi agudo)</strong>. Bajo cada diagrama, los trastes en el mismo orden.
+        </p>
+      </div>
+
+      <!-- Barra de búsqueda y filtros -->
+      <div class="filters-panel">
+        <div class="search-row">
+          <div class="search-box">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.35-4.35"></path>
+            </svg>
+            <input
+              type="search"
+              id="searchInput"
+              placeholder="Buscar acorde, nota o trastes (ej. Do, Gm, F#7, x-3-2-0-1-0)..."
+              autocomplete="off"
+            />
+            <button type="button" id="clearSearchBtn" class="clear-btn hidden" aria-label="Limpiar búsqueda">✕</button>
+          </div>
+          <div class="results-counter" id="resultsCounter">36 acordes</div>
+        </div>
+
+        <!-- Tabs de Apartados -->
+        <div class="filter-strip" id="sectionTabs" role="tablist" aria-label="Apartados del diccionario">
+          <button type="button" class="filter-chip active" data-section="all">Todos (6)</button>
+          <button type="button" class="filter-chip" data-section="maj-nat">1. Mayores</button>
+          <button type="button" class="filter-chip" data-section="maj-acc">2. Mayores #/♭</button>
+          <button type="button" class="filter-chip" data-section="min-nat">3. Menores</button>
+          <button type="button" class="filter-chip" data-section="min-acc">4. Menores #/♭</button>
+          <button type="button" class="filter-chip" data-section="dom7-nat">5. Séptima (7)</button>
+          <button type="button" class="filter-chip" data-section="dom7-acc">6. Séptima #/♭</button>
+        </div>
+
+        <!-- Filtros secundarios: Nota raíz y Forma CAGED -->
+        <div class="subfilters-row">
+          <div class="subfilter-group">
+            <span class="subfilter-label">Nota raíz:</span>
+            <div class="mini-chips" id="rootFilterChips">
+              <!-- Poblado dinámicamente -->
+            </div>
+          </div>
+          <div class="subfilter-group">
+            <span class="subfilter-label">Forma CAGED:</span>
+            <div class="mini-chips" id="shapeFilterChips">
+              <button type="button" class="mini-chip active" data-shape="all">Todas</button>
+              <button type="button" class="mini-chip" data-shape="C">C</button>
+              <button type="button" class="mini-chip" data-shape="A">A</button>
+              <button type="button" class="mini-chip" data-shape="G">G</button>
+              <button type="button" class="mini-chip" data-shape="E">E</button>
+              <button type="button" class="mini-chip" data-shape="D">D</button>
+              <button type="button" class="mini-chip" data-shape="Alt">Alternativa</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contenedor de los 6 Apartados -->
+      <div id="dictionaryContainer" class="dictionary-sections">
+        <!-- Poblado dinámicamente desde app.js -->
+      </div>
+
+      <!-- Guía de lectura (Página 6 del PDF) -->
+      <section class="guide-footer-card" id="guideSection">
+        <div class="guide-header">
+          <span class="guide-badge">Página 6 · Guía práctica</span>
+          <h2>Cómo leer y aprovechar esta guía</h2>
+        </div>
+        <ul class="guide-list" id="guideTipsList">
+          <!-- Poblado dinámicamente -->
+        </ul>
+        <div class="caged-explainer">
+          <h3>¿Qué es el sistema CAGED?</h3>
+          <p>
+            Cualquier acorde de guitarra puede tocarse a lo largo de todo el mástil usando cinco moldes derivados de los acordes abiertos básicos:
+            <strong>C (Do)</strong>, <strong>A (La)</strong>, <strong>G (Sol)</strong>, <strong>E (Mi)</strong> y <strong>D (Re)</strong>.
+            Cada forma enlaza con la siguiente en orden C → A → G → E → D, cubriendo todo el diapasón sin dejar zonas vacías.
+          </p>
+        </div>
+      </section>
+    </section>
+
+    <!-- COLUMNA DERECHA (STICKY EN PC / DRAWER EN MÓVIL): ESCENARIO INTERACTIVO DE GUITARRA -->
+    <aside class="stage-pane" id="guitarStage" aria-label="Escenario interactivo de guitarra">
+      <div class="stage-backdrop" id="stageMobileBackdrop"></div>
+      <div class="stage-card">
+        <div class="stage-mobile-handle">
+          <span class="handle-bar"></span>
+          <button type="button" class="stage-close-btn" id="closeStageBtn" aria-label="Cerrar mástil">✕</button>
+        </div>
+
+        <!-- Cabecera del acorde activo -->
+        <div class="stage-header">
+          <div class="stage-title-block">
+            <div class="stage-badges">
+              <span class="shape-pill" id="stageShapePill">Forma C</span>
+              <span class="quality-pill" id="stageQualityPill">Mayor (1 – 3 – 5)</span>
+            </div>
+            <h2 class="stage-chord-name" id="stageChordName">Do <span class="en-sub">C</span></h2>
+            <p class="stage-chord-notes" id="stageChordNotes">Notas: Do · Mi · Sol</p>
+          </div>
+          <div class="stage-tab-code">
+            <span class="tab-label">Trastes</span>
+            <code id="stageFretsCode">x-3-2-0-1-0</code>
+          </div>
+        </div>
+
+        <!-- Selector de vista: Diagrama grande vs Mástil completo -->
+        <div class="stage-view-switch">
+          <div class="segmented full-width" id="stageViewToggle">
+            <button type="button" data-view="diagram" class="active">🎸 Diapasón</button>
+            <button type="button" data-view="neck">📏 Mástil (0–15)</button>
+          </div>
+        </div>
+
+        <!-- Lienzo visual de guitarra (con boca acústica sutil detrás) -->
+        <div class="guitar-visual-box">
+          <div class="soundhole-glow" aria-hidden="true"></div>
+          <div id="interactiveDiagramContainer" class="interactive-diagram-wrap">
+            <!-- SVG interactivo grande -->
+          </div>
+          <div id="fullNeckContainer" class="full-neck-wrap hidden">
+            <!-- SVG mástil completo 0-15 trastes -->
+          </div>
+          <div class="pluck-feedback" id="pluckFeedback" aria-live="polite">
+            Toca o haz clic en cualquier cuerda o nota para escucharla individualmente
+          </div>
+        </div>
+
+        <!-- Controles de reproducción estilo amplificador / pedalera -->
+        <div class="amp-controls">
+          <div class="play-buttons-grid">
+            <button type="button" class="btn-strum primary" id="btnStrumDown">
+              <span class="play-arrow">↓</span>
+              <span>Rasgueo</span>
+            </button>
+            <button type="button" class="btn-strum" id="btnStrumUp">
+              <span class="play-arrow">↑</span>
+              <span>Arriba</span>
+            </button>
+            <button type="button" class="btn-strum" id="btnArpeggio">
+              <span class="play-arrow">♩</span>
+              <span>Arpegio</span>
+            </button>
+            <button type="button" class="btn-strum mute-btn" id="btnMuteStrings" title="Silenciar cuerdas">
+              <span class="play-arrow">✋</span>
+              <span>Parar</span>
+            </button>
+          </div>
+
+          <div class="amp-knobs-row">
+            <div class="knob-group">
+              <span class="knob-label">Velocidad</span>
+              <div class="segmented compact" id="speedToggle">
+                <button type="button" data-speed="slow">Lento</button>
+                <button type="button" data-speed="normal" class="active">Normal</button>
+                <button type="button" data-speed="fast">Rápido</button>
+              </div>
+            </div>
+            <div class="knob-group volume-group">
+              <label for="volumeSlider" class="knob-label">Volumen</label>
+              <input type="range" id="volumeSlider" min="0" max="100" value="85" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Desglose cuerda por cuerda (tocable) -->
+        <div class="string-breakdown">
+          <div class="breakdown-title">
+            <span>Cuerdas (toca una para oírla):</span>
+            <button type="button" class="btn-add-prog-inline" id="stageAddProgBtn">+ Añadir a progresión</button>
+          </div>
+          <div class="string-pills" id="stringBreakdownPills">
+            <!-- 6 botones interactivos -->
+          </div>
+        </div>
+
+        <!-- Navegación rápida entre las 5 formas CAGED del mismo acorde -->
+        <div class="stage-caged-switcher">
+          <span class="switcher-label">Mismo acorde en otras formas CAGED:</span>
+          <div class="caged-mini-tabs" id="stageVoicingTabs">
+            <!-- Poblado dinámicamente -->
+          </div>
+        </div>
+
+        <p class="stage-tip hidden" id="stageTipBox"></p>
+      </div>
+    </aside>
+  </main>
+
+  <!-- BARRA FLOTANTE INFERIOR PARA MÓVIL / CELULAR -->
+  <div class="mobile-player-bar" id="mobilePlayerBar">
+    <button type="button" class="mobile-bar-info" id="mobileExpandStageBtn">
+      <span class="mobile-bar-dot"></span>
+      <div class="mobile-bar-text">
+        <strong id="mobileChordTitle">Do · Forma C</strong>
+        <span id="mobileChordFrets">x-3-2-0-1-0 · Ver mástil ▲</span>
+      </div>
+    </button>
+    <div class="mobile-bar-actions">
+      <button type="button" class="mobile-play-btn" id="mobileArpBtn" aria-label="Tocar arpegio">♩</button>
+      <button type="button" class="mobile-play-btn main" id="mobileStrumBtn" aria-label="Rasguear acorde">🔊 Tocar</button>
+    </div>
+  </div>
+
+  <!-- MODAL AFINADOR DE GUITARRA -->
+  <div class="modal-overlay hidden" id="tunerModal" role="dialog" aria-modal="true" aria-labelledby="tunerModalTitle">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <h2 id="tunerModalTitle">🎛️ Afinador de Referencia (Estándar)</h2>
+          <p>Pulsa una cuerda para escuchar su tono exacto al aire (afinación E-A-D-G-B-E).</p>
+        </div>
+        <button type="button" class="modal-close" id="closeTunerBtn" aria-label="Cerrar afinador">✕</button>
+      </div>
+      <div class="tuner-headstock">
+        <div class="tuner-strings-grid" id="tunerStringsGrid">
+          <!-- Poblado dinámicamente -->
+        </div>
+        <div class="tuner-actions">
+          <button type="button" class="btn-strum primary" id="tunerPlayAllBtn">♩ Tocar las 6 cuerdas (6ª → 1ª)</button>
+          <button type="button" class="btn-strum mute-btn" id="tunerStopBtn">✋ Silenciar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL / PANEL PRACTICADOR DE PROGRESIONES -->
+  <div class="modal-overlay hidden" id="progressionModal" role="dialog" aria-modal="true" aria-labelledby="progModalTitle">
+    <div class="modal-panel wide">
+      <div class="modal-header">
+        <div>
+          <h2 id="progModalTitle">🎼 Practicador de Progresiones</h2>
+          <p>Combina acordes del diccionario o elige una progresión clásica para escuchar cómo suenan juntos.</p>
+        </div>
+        <button type="button" class="modal-close" id="closeProgressionBtn" aria-label="Cerrar progresiones">✕</button>
+      </div>
+
+      <div class="prog-presets">
+        <span class="subfilter-label">Progresiones listas para tocar:</span>
+        <div class="preset-chips" id="presetChips">
+          <!-- Poblado dinámicamente -->
+        </div>
+      </div>
+
+      <div class="prog-sequence" id="progressionSequence">
+        <!-- Tarjetas de la progresión -->
+      </div>
+
+      <div class="prog-transport">
+        <div class="prog-transport-left">
+          <button type="button" class="btn-strum primary" id="progPlayToggleBtn">▶ Reproducir Loop</button>
+          <button type="button" class="btn-outline" id="progClearBtn">Limpiar</button>
+        </div>
+        <div class="prog-transport-right">
+          <label class="bpm-control">
+            <span>Ritmo:</span>
+            <select id="progRhythmSelect">
+              <option value="single">1 Rasgueo por compás</option>
+              <option value="ballad" selected>Balada (↓ · ↓ ↑ · ↑ ↓ ↑)</option>
+              <option value="arp">Arpegio suave</option>
+            </select>
+          </label>
+          <label class="bpm-control">
+            <span>Tempo: <strong id="bpmValue">88</strong> BPM</span>
+            <input type="range" id="bpmSlider" min="55" max="145" value="88" />
+          </label>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+/**
+ * Diccionario Visual Completo de Acordes en Guitarra
+ * Datos completos de los 6 apartados (36 acordes, ~198 digitaciones CAGED + alternativas).
+ * Cuerdas en orden [6ª Mi grave, 5ª La, 4ª Re, 3ª Sol, 2ª Si, 1ª Mi agudo].
+ */
+(function (global) {
+  "use strict";
+
+  const STRINGS_INFO = [
+    { number: 6, nameEs: "Mi", nameEn: "E", octave: 2, label: "6ª (Mi grave)", midi: 40, freq: 82.4069 },
+    { number: 5, nameEs: "La", nameEn: "A", octave: 2, label: "5ª (La)", midi: 45, freq: 110.0 },
+    { number: 4, nameEs: "Re", nameEn: "D", octave: 3, label: "4ª (Re)", midi: 50, freq: 146.8324 },
+    { number: 3, nameEs: "Sol", nameEn: "G", octave: 3, label: "3ª (Sol)", midi: 55, freq: 195.9977 },
+    { number: 2, nameEs: "Si", nameEn: "B", octave: 3, label: "2ª (Si)", midi: 59, freq: 246.9417 },
+    { number: 1, nameEs: "Mi", nameEn: "E", octave: 4, label: "1ª (Mi agudo)", midi: 64, freq: 329.6276 }
+  ];
+
+  // Mapa de conversión Español <-> Americano para todas las notas mostradas en el diccionario
+  const NOTE_MAP = {
+    "Do": "C", "Do#": "C#", "Reb": "D♭",
+    "Re": "D", "Re#": "D#", "Mib": "E♭",
+    "Mi": "E",
+    "Fa": "F", "Fa#": "F#", "Solb": "G♭",
+    "Sol": "G", "Sol#": "G#", "Lab": "A♭",
+    "La": "A", "La#": "A#", "Sib": "B♭",
+    "Si": "B"
+  };
+
+  // Semitono (0..11, Do=0) para verificación y cálculo armónico
+  const NOTE_SEMITONE = {
+    "Do": 0,
+    "Do#": 1, "Reb": 1,
+    "Re": 2,
+    "Re#": 3, "Mib": 3,
+    "Mi": 4,
+    "Fa": 5,
+    "Fa#": 6, "Solb": 6,
+    "Sol": 7,
+    "Sol#": 8, "Lab": 8,
+    "La": 9,
+    "La#": 10, "Sib": 10,
+    "Si": 11
+  };
+
+  const SECTIONS = [
+    {
+      id: "maj-nat",
+      number: 1,
+      title: "1. Acordes Mayores Naturales (Do – Si)",
+      shortTitle: "Mayores Naturales",
+      subtitle: "Sonido brillante y estable.",
+      quality: "major",
+      formula: "1 – 3 – 5",
+      formulaDesc: "Tónica, 3ª mayor (4 semitonos) y 5ª justa (7 semitonos).",
+      columns: ["Forma C", "Forma A", "Forma G", "Forma E", "Forma D", "Alternativa"],
+      color: "#2563eb"
+    },
+    {
+      id: "maj-acc",
+      number: 2,
+      title: "2. Acordes Mayores Sostenidos / Bemoles (# / ♭)",
+      shortTitle: "Mayores # / ♭",
+      subtitle: "Las mismas formas CAGED, un traste arriba de la nota natural anterior.",
+      quality: "major",
+      formula: "1 – 3 – 5",
+      formulaDesc: "Posiciones mayores desplazadas un semitono (un traste).",
+      columns: ["Forma C", "Forma A", "Forma G", "Forma E", "Forma D", "Alternativa"],
+      color: "#3b82f6"
+    },
+    {
+      id: "min-nat",
+      number: 3,
+      title: "3. Acordes Menores Naturales (Dom – Sim)",
+      shortTitle: "Menores Naturales",
+      subtitle: "Sonido melancólico: la tercera baja un semitono (un traste).",
+      quality: "minor",
+      formula: "1 – ♭3 – 5",
+      formulaDesc: "Tónica, 3ª menor (3 semitonos) y 5ª justa (7 semitonos).",
+      columns: ["Forma Cm", "Forma Am", "Forma Gm", "Forma Em", "Forma Dm", "Alternativa"],
+      color: "#6d28d9"
+    },
+    {
+      id: "min-acc",
+      number: 4,
+      title: "4. Acordes Menores Sostenidos / Bemoles (#m / ♭m)",
+      shortTitle: "Menores # / ♭",
+      subtitle: "Posiciones menores desplazadas un semitono.",
+      quality: "minor",
+      formula: "1 – ♭3 – 5",
+      formulaDesc: "Posiciones menores desplazadas un semitono (un traste).",
+      columns: ["Forma Cm", "Forma Am", "Forma Gm", "Forma Em", "Forma Dm", "Alternativa"],
+      color: "#7c3aed"
+    },
+    {
+      id: "dom7-nat",
+      number: 5,
+      title: "5. Acordes Séptima de Dominante Naturales (Do7 – Si7)",
+      shortTitle: "Séptima Naturales",
+      subtitle: "Tensión típica de blues, jazz y cadencias que resuelven a la tónica.",
+      quality: "dom7",
+      formula: "1 – 3 – 5 – ♭7",
+      formulaDesc: "Tónica, 3ª mayor, 5ª justa y 7ª menor (10 semitonos).",
+      columns: ["Forma C7", "Forma A7", "Forma G7", "Forma E7", "Forma D7", "Alternativa"],
+      color: "#b45309"
+    },
+    {
+      id: "dom7-acc",
+      number: 6,
+      title: "6. Acordes Séptima Sostenidos / Bemoles (#7 / ♭7)",
+      shortTitle: "Séptima # / ♭",
+      subtitle: "Las cinco alteraciones en su versión de séptima de dominante.",
+      quality: "dom7",
+      formula: "1 – 3 – 5 – ♭7",
+      formulaDesc: "Acordes de 7ª de dominante en las 5 tonalidades alteradas.",
+      columns: ["Forma C7", "Forma A7", "Forma G7", "Forma E7", "Forma D7", "Alternativa"],
+      color: "#d97706"
+    }
+  ];
+
+  /**
+   * Helper compacto para construir una digitación.
+   * fretsStr: "x-3-2-0-1-0"
+   * notes: ["Do", "Mi", "Sol", "Do", "Mi"] o array de 6 con null para "x"
+   * startFret: número de traste inicial del diagrama (1 por defecto)
+   * barre: { fret, fromString, toString } opcional (fromString/toString en índice 0..5, 0=6ª cuerda, 5=1ª cuerda)
+   */
+  function v(shapeKey, shapeLabel, fretsStr, notes6, startFret, barre) {
+    const frets = fretsStr.split("-").map((tok) => (tok === "x" ? null : parseInt(tok, 10)));
+    return {
+      shapeKey,
+      shapeLabel,
+      fretsStr,
+      frets,
+      notes: notes6,
+      startFret: startFret || 1,
+      barre: barre || null
+    };
+  }
+
+  const CHORDS = [
+    // =========================================================
+    // 1. ACORDES MAYORES NATURALES (Do - Si)
+    // =========================================================
+    {
+      id: "do-maj",
+      sectionId: "maj-nat",
+      nameEs: "Do",
+      altEs: null,
+      nameEn: "C",
+      altEn: null,
+      rootEs: "Do",
+      rootPitch: 0,
+      quality: "major",
+      chordNotesEs: ["Do", "Mi", "Sol"],
+      voicings: [
+        v("C", "Forma C", "x-3-2-0-1-0", [null, "Do", "Mi", "Sol", "Do", "Mi"], 1, null),
+        v("A", "Forma A", "x-3-5-5-5-3", [null, "Do", "Sol", "Do", "Mi", "Sol"], 3, { fret: 3, from: 1, to: 5 }),
+        v("G", "Forma G", "8-7-5-5-5-8", ["Do", "Mi", "Sol", "Do", "Mi", "Do"], 5, { fret: 5, from: 2, to: 4 }),
+        v("E", "Forma E", "8-10-10-9-8-8", ["Do", "Sol", "Do", "Mi", "Sol", "Do"], 8, { fret: 8, from: 0, to: 5 }),
+        v("D", "Forma D", "x-x-10-12-13-12", [null, null, "Do", "Sol", "Do", "Mi"], 10, null),
+        v("Alt", "Alternativa", "x-3-2-0-1-3", [null, "Do", "Mi", "Sol", "Do", "Sol"], 1, null)
+      ]
+    },
+    {
+      id: "re-maj",
+      sectionId: "maj-nat",
+      nameEs: "Re",
+      altEs: null,
+      nameEn: "D",
+      altEn: null,
+      rootEs: "Re",
+      rootPitch: 2,
+      quality: "major",
+      chordNotesEs: ["Re", "Fa#", "La"],
+      voicings: [
+        v("C", "Forma C", "x-5-4-2-3-2", [null, "Re", "Fa#", "La", "Re", "Fa#"], 2, { fret: 2, from: 2, to: 5 }),
+        v("A", "Forma A", "x-5-7-7-7-5", [null, "Re", "La", "Re", "Fa#", "La"], 5, { fret: 5, from: 1, to: 5 }),
+        v("G", "Forma G", "10-9-7-7-7-10", ["Re", "Fa#", "La", "Re", "Fa#", "Re"], 7, { fret: 7, from: 2, to: 4 }),
+        v("E", "Forma E", "10-12-12-11-10-10", ["Re", "La", "Re", "Fa#", "La", "Re"], 10, { fret: 10, from: 0, to: 5 }),
+        v("D", "Forma D", "x-x-0-2-3-2", [null, null, "Re", "La", "Re", "Fa#"], 1, null),
+        v("Alt", "Alternativa", "x-x-12-14-15-14", [null, null, "Re", "La", "Re", "Fa#"], 12, null)
+      ]
+    },
+    {
+      id: "mi-maj",
+      sectionId: "maj-nat",
+      nameEs: "Mi",
+      altEs: null,
+      nameEn: "E",
+      altEn: null,
+      rootEs: "Mi",
+      rootPitch: 4,
+      quality: "major",
+      chordNotesEs: ["Mi", "Sol#", "Si"],
+      voicings: [
+        v("C", "Forma C", "x-7-6-4-5-4", [null, "Mi", "Sol#", "Si", "Mi", "Sol#"], 4, { fret: 4, from: 2, to: 5 }),
+        v("A", "Forma A", "x-7-9-9-9-7", [null, "Mi", "Si", "Mi", "Sol#", "Si"], 7, { fret: 7, from: 1, to: 5 }),
+        v("G", "Forma G", "12-11-9-9-9-12", ["Mi", "Sol#", "Si", "Mi", "Sol#", "Mi"], 9, { fret: 9, from: 2, to: 4 }),
+        v("E", "Forma E", "0-2-2-1-0-0", ["Mi", "Si", "Mi", "Sol#", "Si", "Mi"], 1, null),
+        v("D", "Forma D", "x-x-2-4-5-4", [null, null, "Mi", "Si", "Mi", "Sol#"], 2, null),
+        v("Alt", "Alternativa", "12-14-14-13-12-12", ["Mi", "Si", "Mi", "Sol#", "Si", "Mi"], 12, { fret: 12, from: 0, to: 5 })
+      ]
+    },
+    {
+      id: "fa-maj",
+      sectionId: "maj-nat",
+      nameEs: "Fa",
+      altEs: null,
+      nameEn: "F",
+      altEn: null,
+      rootEs: "Fa",
+      rootPitch: 5,
+      quality: "major",
+      chordNotesEs: ["Fa", "La", "Do"],
+      voicings: [
+        v("C", "Forma C", "x-8-7-5-6-5", [null, "Fa", "La", "Do", "Fa", "La"], 5, { fret: 5, from: 2, to: 5 }),
+        v("A", "Forma A", "x-8-10-10-10-8", [null, "Fa", "Do", "Fa", "La", "Do"], 8, { fret: 8, from: 1, to: 5 }),
+        v("G", "Forma G", "13-12-10-10-10-13", ["Fa", "La", "Do", "Fa", "La", "Fa"], 10, { fret: 10, from: 2, to: 4 }),
+        v("E", "Forma E", "1-3-3-2-1-1", ["Fa", "Do", "Fa", "La", "Do", "Fa"], 1, { fret: 1, from: 0, to: 5 }),
+        v("D", "Forma D", "x-x-3-5-6-5", [null, null, "Fa", "Do", "Fa", "La"], 3, null),
+        v("Alt", "Alternativa", "x-x-3-2-1-1", [null, null, "Fa", "La", "Do", "Fa"], 1, { fret: 1, from: 4, to: 5 })
+      ]
+    },
+    {
+      id: "sol-maj",
+      sectionId: "maj-nat",
+      nameEs: "Sol",
+      altEs: null,
+      nameEn: "G",
+      altEn: null,
+      rootEs: "Sol",
+      rootPitch: 7,
+      quality: "major",
+      chordNotesEs: ["Sol", "Si", "Re"],
+      voicings: [
+        v("C", "Forma C", "x-10-9-7-8-7", [null, "Sol", "Si", "Re", "Sol", "Si"], 7, { fret: 7, from: 2, to: 5 }),
+        v("A", "Forma A", "x-10-12-12-12-10", [null, "Sol", "Re", "Sol", "Si", "Re"], 10, { fret: 10, from: 1, to: 5 }),
+        v("G", "Forma G", "3-2-0-0-0-3", ["Sol", "Si", "Re", "Sol", "Si", "Sol"], 1, null),
+        v("E", "Forma E", "3-5-5-4-3-3", ["Sol", "Re", "Sol", "Si", "Re", "Sol"], 3, { fret: 3, from: 0, to: 5 }),
+        v("D", "Forma D", "x-x-5-7-8-7", [null, null, "Sol", "Re", "Sol", "Si"], 5, null),
+        v("Alt", "Alternativa", "3-2-0-0-3-3", ["Sol", "Si", "Re", "Sol", "Re", "Sol"], 1, null)
+      ]
+    },
+    {
+      id: "la-maj",
+      sectionId: "maj-nat",
+      nameEs: "La",
+      altEs: null,
+      nameEn: "A",
+      altEn: null,
+      rootEs: "La",
+      rootPitch: 9,
+      quality: "major",
+      chordNotesEs: ["La", "Do#", "Mi"],
+      voicings: [
+        v("C", "Forma C", "x-12-11-9-10-9", [null, "La", "Do#", "Mi", "La", "Do#"], 9, { fret: 9, from: 2, to: 5 }),
+        v("A", "Forma A", "x-0-2-2-2-0", [null, "La", "Mi", "La", "Do#", "Mi"], 1, null),
+        v("G", "Forma G", "5-4-2-2-2-5", ["La", "Do#", "Mi", "La", "Do#", "La"], 2, { fret: 2, from: 2, to: 4 }),
+        v("E", "Forma E", "5-7-7-6-5-5", ["La", "Mi", "La", "Do#", "Mi", "La"], 5, { fret: 5, from: 0, to: 5 }),
+        v("D", "Forma D", "x-x-7-9-10-9", [null, null, "La", "Mi", "La", "Do#"], 7, null),
+        v("Alt", "Alternativa", "x-12-14-14-14-12", [null, "La", "Mi", "La", "Do#", "Mi"], 12, { fret: 12, from: 1, to: 5 })
+      ]
+    },
+    {
+      id: "si-maj",
+      sectionId: "maj-nat",
+      nameEs: "Si",
+      altEs: null,
+      nameEn: "B",
+      altEn: null,
+      rootEs: "Si",
+      rootPitch: 11,
+      quality: "major",
+      chordNotesEs: ["Si", "Re#", "Fa#"],
+      voicings: [
+        v("C", "Forma C", "x-14-13-11-12-11", [null, "Si", "Re#", "Fa#", "Si", "Re#"], 11, { fret: 11, from: 2, to: 5 }),
+        v("A", "Forma A", "x-2-4-4-4-2", [null, "Si", "Fa#", "Si", "Re#", "Fa#"], 1, { fret: 2, from: 1, to: 5 }),
+        v("G", "Forma G", "7-6-4-4-4-7", ["Si", "Re#", "Fa#", "Si", "Re#", "Si"], 4, { fret: 4, from: 2, to: 4 }),
+        v("E", "Forma E", "7-9-9-8-7-7", ["Si", "Fa#", "Si", "Re#", "Fa#", "Si"], 7, { fret: 7, from: 0, to: 5 }),
+        v("D", "Forma D", "x-x-9-11-12-11", [null, null, "Si", "Fa#", "Si", "Re#"], 9, null),
+        v("Alt", "Alternativa", "x-2-4-4-4-x", [null, "Si", "Fa#", "Si", "Re#", null], 1, { fret: 4, from: 2, to: 4 })
+      ]
+    },
+
+    // =========================================================
+    // 2. ACORDES MAYORES SOSTENIDOS / BEMOLES (# / ♭)
+    // =========================================================
+    {
+      id: "reb-maj",
+      sectionId: "maj-acc",
+      nameEs: "Do#",
+      altEs: "Reb",
+      nameEn: "C#",
+      altEn: "D♭",
+      rootEs: "Reb",
+      rootPitch: 1,
+      quality: "major",
+      chordNotesEs: ["Reb", "Fa", "Lab"],
+      voicings: [
+        v("C", "Forma C", "x-4-3-1-2-1", [null, "Reb", "Fa", "Lab", "Reb", "Fa"], 1, { fret: 1, from: 2, to: 5 }),
+        v("A", "Forma A", "x-4-6-6-6-4", [null, "Reb", "Lab", "Reb", "Fa", "Lab"], 4, { fret: 4, from: 1, to: 5 }),
+        v("G", "Forma G", "9-8-6-6-6-9", ["Reb", "Fa", "Lab", "Reb", "Fa", "Reb"], 6, { fret: 6, from: 2, to: 4 }),
+        v("E", "Forma E", "9-11-11-10-9-9", ["Reb", "Lab", "Reb", "Fa", "Lab", "Reb"], 9, { fret: 9, from: 0, to: 5 }),
+        v("D", "Forma D", "x-x-11-13-14-13", [null, null, "Reb", "Lab", "Reb", "Fa"], 11, null),
+        null
+      ]
+    },
+    {
+      id: "mib-maj",
+      sectionId: "maj-acc",
+      nameEs: "Re#",
+      altEs: "Mib",
+      nameEn: "D#",
+      altEn: "E♭",
+      rootEs: "Mib",
+      rootPitch: 3,
+      quality: "major",
+      chordNotesEs: ["Mib", "Sol", "Sib"],
+      voicings: [
+        v("C", "Forma C", "x-6-5-3-4-3", [null, "Mib", "Sol", "Sib", "Mib", "Sol"], 3, { fret: 3, from: 2, to: 5 }),
+        v("A", "Forma A", "x-6-8-8-8-6", [null, "Mib", "Sib", "Mib", "Sol", "Sib"], 6, { fret: 6, from: 1, to: 5 }),
+        v("G", "Forma G", "11-10-8-8-8-11", ["Mib", "Sol", "Sib", "Mib", "Sol", "Mib"], 8, { fret: 8, from: 2, to: 4 }),
+        v("E", "Forma E", "11-13-13-12-11-11", ["Mib", "Sib", "Mib", "Sol", "Sib", "Mib"], 11, { fret: 11, from: 0, to: 5 }),
+        v("D", "Forma D", "x-x-1-3-4-3", [null, null, "Mib", "Sib", "Mib", "Sol"], 1, null),
+        null
+      ]
+    },
+    {
+      id: "fas-maj",
+      sectionId: "maj-acc",
+      nameEs: "Fa#",
+      altEs: "Solb",
+      nameEn: "F#",
+      altEn: "G♭",
+      rootEs: "Fa#",
+      rootPitch: 6,
+      quality: "major",
+      chordNotesEs: ["Fa#", "La#", "Do#"],
+      voicings: [
+        v("C", "Forma C", "x-9-8-6-7-6", [null, "Fa#", "La#", "Do#", "Fa#", "La#"], 6, { fret: 6, from: 2, to: 5 }),
+        v("A", "Forma A", "x-9-11-11-11-9", [null, "Fa#", "Do#", "Fa#", "La#", "Do#"], 9, { fret: 9, from: 1, to: 5 }),
+        v("G", "Forma G", "14-13-11-11-11-14", ["Fa#", "La#", "Do#", "Fa#", "La#", "Fa#"], 11, { fret: 11, from: 2, to: 4 }),
+        v("E", "Forma E", "2-4-4-3-2-2", ["Fa#", "Do#", "Fa#", "La#", "Do#", "Fa#"], 1, { fret: 2, from: 0, to: 5 }),
+        v("D", "Forma D", "x-x-4-6-7-6", [null, null, "Fa#", "Do#", "Fa#", "La#"], 4, null),
+        null
+      ]
+    },
+    {
+      id: "lab-maj",
+      sectionId: "maj-acc",
+      nameEs: "Sol#",
+      altEs: "Lab",
+      nameEn: "G#",
+      altEn: "A♭",
+      rootEs: "Lab",
+      rootPitch: 8,
+      quality: "major",
+      chordNotesEs: ["Lab", "Do", "Mib"],
+      voicings: [
+        v("C", "Forma C", "x-11-10-8-9-8", [null, "Lab", "Do", "Mib", "Lab", "Do"], 8, { fret: 8, from: 2, to: 5 }),
+        v("A", "Forma A", "x-11-13-13-13-11", [null, "Lab", "Mib", "Lab", "Do", "Mib"], 11, { fret: 11, from: 1, to: 5 }),
+        v("G", "Forma G", "4-3-1-1-1-4", ["Lab", "Do", "Mib", "Lab", "Do", "Lab"], 1, { fret: 1, from: 2, to: 4 }),
+        v("E", "Forma E", "4-6-6-5-4-4", ["Lab", "Mib", "Lab", "Do", "Mib", "Lab"], 4, { fret: 4, from: 0, to: 5 }),
+        v("D", "Forma D", "x-x-6-8-9-8", [null, null, "Lab", "Mib", "Lab", "Do"], 6, null),
+        null
+      ]
+    },
+    {
+      id: "sib-maj",
+      sectionId: "maj-acc",
+      nameEs: "La#",
+      altEs: "Sib",
+      nameEn: "A#",
+      altEn: "B♭",
+      rootEs: "Sib",
+      rootPitch: 10,
+      quality: "major",
+      chordNotesEs: ["Sib", "Re", "Fa"],
+      voicings: [
+        v("C", "Forma C", "x-13-12-10-11-10", [null, "Sib", "Re", "Fa", "Sib", "Re"], 10, { fret: 10, from: 2, to: 5 }),
+        v("A", "Forma A", "x-1-3-3-3-1", [null, "Sib", "Fa", "Sib", "Re", "Fa"], 1, { fret: 1, from: 1, to: 5 }),
+        v("G", "Forma G", "6-5-3-3-3-6", ["Sib", "Re", "Fa", "Sib", "Re", "Sib"], 3, { fret: 3, from: 2, to: 4 }),
+        v("E", "Forma E", "6-8-8-7-6-6", ["Sib", "Fa", "Sib", "Re", "Fa", "Sib"], 6, { fret: 6, from: 0, to: 5 }),
+        v("D", "Forma D", "x-x-8-10-11-10", [null, null, "Sib", "Fa", "Sib", "Re"], 8, null),
+        null
+      ]
+    },
+
+    // =========================================================
+    // 3. ACORDES MENORES NATURALES (Dom - Sim)
+    // =========================================================
+    {
+      id: "do-min",
+      sectionId: "min-nat",
+      nameEs: "Dom",
+      altEs: null,
+      nameEn: "Cm",
+      altEn: null,
+      rootEs: "Do",
+      rootPitch: 0,
+      quality: "minor",
+      chordNotesEs: ["Do", "Mib", "Sol"],
+      voicings: [
+        v("Cm", "Forma Cm", "x-3-1-0-1-x", [null, "Do", "Mib", "Sol", "Do", null], 1, null),
+        v("Am", "Forma Am", "x-3-5-5-4-3", [null, "Do", "Sol", "Do", "Mib", "Sol"], 3, { fret: 3, from: 1, to: 5 }),
+        v("Gm", "Forma Gm", "8-6-5-5-x-8", ["Do", "Mib", "Sol", "Do", null, "Do"], 5, { fret: 5, from: 2, to: 3 }),
+        v("Em", "Forma Em", "8-10-10-8-8-8", ["Do", "Sol", "Do", "Mib", "Sol", "Do"], 8, { fret: 8, from: 0, to: 5 }),
+        v("Dm", "Forma Dm", "x-x-10-12-13-11", [null, null, "Do", "Sol", "Do", "Mib"], 10, null),
+        null
+      ]
+    },
+    {
+      id: "re-min",
+      sectionId: "min-nat",
+      nameEs: "Rem",
+      altEs: null,
+      nameEn: "Dm",
+      altEn: null,
+      rootEs: "Re",
+      rootPitch: 2,
+      quality: "minor",
+      chordNotesEs: ["Re", "Fa", "La"],
+      voicings: [
+        v("Cm", "Forma Cm", "x-5-3-2-3-x", [null, "Re", "Fa", "La", "Re", null], 2, null),
+        v("Am", "Forma Am", "x-5-7-7-6-5", [null, "Re", "La", "Re", "Fa", "La"], 5, { fret: 5, from: 1, to: 5 }),
+        v("Gm", "Forma Gm", "10-8-7-7-x-10", ["Re", "Fa", "La", "Re", null, "Re"], 7, { fret: 7, from: 2, to: 3 }),
+        v("Em", "Forma Em", "10-12-12-10-10-10", ["Re", "La", "Re", "Fa", "La", "Re"], 10, { fret: 10, from: 0, to: 5 }),
+        v("Dm", "Forma Dm", "x-x-0-2-3-1", [null, null, "Re", "La", "Re", "Fa"], 1, null),
+        v("Alt", "Alternativa", "x-x-12-14-15-13", [null, null, "Re", "La", "Re", "Fa"], 12, null)
+      ]
+    },
+    {
+      id: "mi-min",
+      sectionId: "min-nat",
+      nameEs: "Mim",
+      altEs: null,
+      nameEn: "Em",
+      altEn: null,
+      rootEs: "Mi",
+      rootPitch: 4,
+      quality: "minor",
+      chordNotesEs: ["Mi", "Sol", "Si"],
+      voicings: [
+        v("Cm", "Forma Cm", "x-7-5-4-5-x", [null, "Mi", "Sol", "Si", "Mi", null], 4, null),
+        v("Am", "Forma Am", "x-7-9-9-8-7", [null, "Mi", "Si", "Mi", "Sol", "Si"], 7, { fret: 7, from: 1, to: 5 }),
+        v("Gm", "Forma Gm", "12-10-9-9-x-12", ["Mi", "Sol", "Si", "Mi", null, "Mi"], 9, { fret: 9, from: 2, to: 3 }),
+        v("Em", "Forma Em", "0-2-2-0-0-0", ["Mi", "Si", "Mi", "Sol", "Si", "Mi"], 1, null),
+        v("Dm", "Forma Dm", "x-x-2-4-5-3", [null, null, "Mi", "Si", "Mi", "Sol"], 2, null),
+        v("Alt", "Alternativa", "12-14-14-12-12-12", ["Mi", "Si", "Mi", "Sol", "Si", "Mi"], 12, { fret: 12, from: 0, to: 5 })
+      ]
+    },
+    {
+      id: "fa-min",
+      sectionId: "min-nat",
+      nameEs: "Fam",
+      altEs: null,
+      nameEn: "Fm",
+      altEn: null,
+      rootEs: "Fa",
+      rootPitch: 5,
+      quality: "minor",
+      chordNotesEs: ["Fa", "Lab", "Do"],
+      voicings: [
+        v("Cm", "Forma Cm", "x-8-6-5-6-x", [null, "Fa", "Lab", "Do", "Fa", null], 5, null),
+        v("Am", "Forma Am", "x-8-10-10-9-8", [null, "Fa", "Do", "Fa", "Lab", "Do"], 8, { fret: 8, from: 1, to: 5 }),
+        v("Gm", "Forma Gm", "13-11-10-10-x-13", ["Fa", "Lab", "Do", "Fa", null, "Fa"], 10, { fret: 10, from: 2, to: 3 }),
+        v("Em", "Forma Em", "1-3-3-1-1-1", ["Fa", "Do", "Fa", "Lab", "Do", "Fa"], 1, { fret: 1, from: 0, to: 5 }),
+        v("Dm", "Forma Dm", "x-x-3-5-6-4", [null, null, "Fa", "Do", "Fa", "Lab"], 3, null),
+        null
+      ]
+    },
+    {
+      id: "sol-min",
+      sectionId: "min-nat",
+      nameEs: "Solm",
+      altEs: null,
+      nameEn: "Gm",
+      altEn: null,
+      rootEs: "Sol",
+      rootPitch: 7,
+      quality: "minor",
+      chordNotesEs: ["Sol", "Sib", "Re"],
+      voicings: [
+        v("Cm", "Forma Cm", "x-10-8-7-8-x", [null, "Sol", "Sib", "Re", "Sol", null], 7, null),
+        v("Am", "Forma Am", "x-10-12-12-11-10", [null, "Sol", "Re", "Sol", "Sib", "Re"], 10, { fret: 10, from: 1, to: 5 }),
+        v("Gm", "Forma Gm", "3-1-0-0-x-3", ["Sol", "Sib", "Re", "Sol", null, "Sol"], 1, null),
+        v("Em", "Forma Em", "3-5-5-3-3-3", ["Sol", "Re", "Sol", "Sib", "Re", "Sol"], 3, { fret: 3, from: 0, to: 5 }),
+        v("Dm", "Forma Dm", "x-x-5-7-8-6", [null, null, "Sol", "Re", "Sol", "Sib"], 5, null),
+        null
+      ]
+    },
+    {
+      id: "la-min",
+      sectionId: "min-nat",
+      nameEs: "Lam",
+      altEs: null,
+      nameEn: "Am",
+      altEn: null,
+      rootEs: "La",
+      rootPitch: 9,
+      quality: "minor",
+      chordNotesEs: ["La", "Do", "Mi"],
+      voicings: [
+        v("Cm", "Forma Cm", "x-12-10-9-10-x", [null, "La", "Do", "Mi", "La", null], 9, null),
+        v("Am", "Forma Am", "x-0-2-2-1-0", [null, "La", "Mi", "La", "Do", "Mi"], 1, null),
+        v("Gm", "Forma Gm", "5-3-2-2-x-5", ["La", "Do", "Mi", "La", null, "La"], 2, { fret: 2, from: 2, to: 3 }),
+        v("Em", "Forma Em", "5-7-7-5-5-5", ["La", "Mi", "La", "Do", "Mi", "La"], 5, { fret: 5, from: 0, to: 5 }),
+        v("Dm", "Forma Dm", "x-x-7-9-10-8", [null, null, "La", "Mi", "La", "Do"], 7, null),
+        v("Alt", "Alternativa", "x-12-14-14-13-12", [null, "La", "Mi", "La", "Do", "Mi"], 12, { fret: 12, from: 1, to: 5 })
+      ]
+    },
+    {
+      id: "si-min",
+      sectionId: "min-nat",
+      nameEs: "Sim",
+      altEs: null,
+      nameEn: "Bm",
+      altEn: null,
+      rootEs: "Si",
+      rootPitch: 11,
+      quality: "minor",
+      chordNotesEs: ["Si", "Re", "Fa#"],
+      voicings: [
+        v("Cm", "Forma Cm", "x-14-12-11-12-x", [null, "Si", "Re", "Fa#", "Si", null], 11, null),
+        v("Am", "Forma Am", "x-2-4-4-3-2", [null, "Si", "Fa#", "Si", "Re", "Fa#"], 1, { fret: 2, from: 1, to: 5 }),
+        v("Gm", "Forma Gm", "7-5-4-4-x-7", ["Si", "Re", "Fa#", "Si", null, "Si"], 4, { fret: 4, from: 2, to: 3 }),
+        v("Em", "Forma Em", "7-9-9-7-7-7", ["Si", "Fa#", "Si", "Re", "Fa#", "Si"], 7, { fret: 7, from: 0, to: 5 }),
+        v("Dm", "Forma Dm", "x-x-9-11-12-10", [null, null, "Si", "Fa#", "Si", "Re"], 9, null),
+        null
+      ]
+    },
+
+    // =========================================================
+    // 4. ACORDES MENORES SOSTENIDOS / BEMOLES (#m / ♭m)
+    // =========================================================
+    {
+      id: "dos-min",
+      sectionId: "min-acc",
+      nameEs: "Do#m",
+      altEs: "Rebm",
+      nameEn: "C#m",
+      altEn: "D♭m",
+      rootEs: "Do#",
+      rootPitch: 1,
+      quality: "minor",
+      chordNotesEs: ["Do#", "Mi", "Sol#"],
+      voicings: [
+        v("Cm", "Forma Cm", "x-4-2-1-2-x", [null, "Do#", "Mi", "Sol#", "Do#", null], 1, null),
+        v("Am", "Forma Am", "x-4-6-6-5-4", [null, "Do#", "Sol#", "Do#", "Mi", "Sol#"], 4, { fret: 4, from: 1, to: 5 }),
+        v("Gm", "Forma Gm", "9-7-6-6-x-9", ["Do#", "Mi", "Sol#", "Do#", null, "Do#"], 6, { fret: 6, from: 2, to: 3 }),
+        v("Em", "Forma Em", "9-11-11-9-9-9", ["Do#", "Sol#", "Do#", "Mi", "Sol#", "Do#"], 9, { fret: 9, from: 0, to: 5 }),
+        v("Dm", "Forma Dm", "x-x-11-13-14-12", [null, null, "Do#", "Sol#", "Do#", "Mi"], 11, null),
+        null
+      ]
+    },
+    {
+      id: "res-min",
+      sectionId: "min-acc",
+      nameEs: "Re#m",
+      altEs: "Mibm",
+      nameEn: "D#m",
+      altEn: "E♭m",
+      rootEs: "Re#",
+      rootPitch: 3,
+      quality: "minor",
+      chordNotesEs: ["Re#", "Fa#", "La#"],
+      voicings: [
+        v("Cm", "Forma Cm", "x-6-4-3-4-x", [null, "Re#", "Fa#", "La#", "Re#", null], 3, null),
+        v("Am", "Forma Am", "x-6-8-8-7-6", [null, "Re#", "La#", "Re#", "Fa#", "La#"], 6, { fret: 6, from: 1, to: 5 }),
+        v("Gm", "Forma Gm", "11-9-8-8-x-11", ["Re#", "Fa#", "La#", "Re#", null, "Re#"], 8, { fret: 8, from: 2, to: 3 }),
+        v("Em", "Forma Em", "11-13-13-11-11-11", ["Re#", "La#", "Re#", "Fa#", "La#", "Re#"], 11, { fret: 11, from: 0, to: 5 }),
+        v("Dm", "Forma Dm", "x-x-1-3-4-2", [null, null, "Re#", "La#", "Re#", "Fa#"], 1, null),
+        null
+      ]
+    },
+    {
+      id: "fas-min",
+      sectionId: "min-acc",
+      nameEs: "Fa#m",
+      altEs: "Solbm",
+      nameEn: "F#m",
+      altEn: "G♭m",
+      rootEs: "Fa#",
+      rootPitch: 6,
+      quality: "minor",
+      chordNotesEs: ["Fa#", "La", "Do#"],
+      voicings: [
+        v("Cm", "Forma Cm", "x-9-7-6-7-x", [null, "Fa#", "La", "Do#", "Fa#", null], 6, null),
+        v("Am", "Forma Am", "x-9-11-11-10-9", [null, "Fa#", "Do#", "Fa#", "La", "Do#"], 9, { fret: 9, from: 1, to: 5 }),
+        v("Gm", "Forma Gm", "14-12-11-11-x-14", ["Fa#", "La", "Do#", "Fa#", null, "Fa#"], 11, { fret: 11, from: 2, to: 3 }),
+        v("Em", "Forma Em", "2-4-4-2-2-2", ["Fa#", "Do#", "Fa#", "La", "Do#", "Fa#"], 1, { fret: 2, from: 0, to: 5 }),
+        v("Dm", "Forma Dm", "x-x-4-6-7-5", [null, null, "Fa#", "Do#", "Fa#", "La"], 4, null),
+        null
+      ]
+    },
+    {
+      id: "sols-min",
+      sectionId: "min-acc",
+      nameEs: "Sol#m",
+      altEs: "Labm",
+      nameEn: "G#m",
+      altEn: "A♭m",
+      rootEs: "Sol#",
+      rootPitch: 8,
+      quality: "minor",
+      chordNotesEs: ["Sol#", "Si", "Re#"],
+      voicings: [
+        v("Cm", "Forma Cm", "x-11-9-8-9-x", [null, "Sol#", "Si", "Re#", "Sol#", null], 8, null),
+        v("Am", "Forma Am", "x-11-13-13-12-11", [null, "Sol#", "Re#", "Sol#", "Si", "Re#"], 11, { fret: 11, from: 1, to: 5 }),
+        v("Gm", "Forma Gm", "4-2-1-1-x-4", ["Sol#", "Si", "Re#", "Sol#", null, "Sol#"], 1, { fret: 1, from: 2, to: 3 }),
+        v("Em", "Forma Em", "4-6-6-4-4-4", ["Sol#", "Re#", "Sol#", "Si", "Re#", "Sol#"], 4, { fret: 4, from: 0, to: 5 }),
+        v("Dm", "Forma Dm", "x-x-6-8-9-7", [null, null, "Sol#", "Re#", "Sol#", "Si"], 6, null),
+        null
+      ]
+    },
+    {
+      id: "sib-min",
+      sectionId: "min-acc",
+      nameEs: "La#m",
+      altEs: "Sibm",
+      nameEn: "A#m",
+      altEn: "B♭m",
+      rootEs: "Sib",
+      rootPitch: 10,
+      quality: "minor",
+      chordNotesEs: ["Sib", "Reb", "Fa"],
+      voicings: [
+        v("Cm", "Forma Cm", "x-13-11-10-11-x", [null, "Sib", "Reb", "Fa", "Sib", null], 10, null),
+        v("Am", "Forma Am", "x-1-3-3-2-1", [null, "Sib", "Fa", "Sib", "Reb", "Fa"], 1, { fret: 1, from: 1, to: 5 }),
+        v("Gm", "Forma Gm", "6-4-3-3-x-6", ["Sib", "Reb", "Fa", "Sib", null, "Sib"], 3, { fret: 3, from: 2, to: 3 }),
+        v("Em", "Forma Em", "6-8-8-6-6-6", ["Sib", "Fa", "Sib", "Reb", "Fa", "Sib"], 6, { fret: 6, from: 0, to: 5 }),
+        v("Dm", "Forma Dm", "x-x-8-10-11-9", [null, null, "Sib", "Fa", "Sib", "Reb"], 8, null),
+        null
+      ]
+    },
+
+    // =========================================================
+    // 5. ACORDES SÉPTIMA DE DOMINANTE NATURALES (Do7 - Si7)
+    // =========================================================
+    {
+      id: "do-7",
+      sectionId: "dom7-nat",
+      nameEs: "Do7",
+      altEs: null,
+      nameEn: "C7",
+      altEn: null,
+      rootEs: "Do",
+      rootPitch: 0,
+      quality: "dom7",
+      chordNotesEs: ["Do", "Mi", "Sol", "Sib"],
+      voicings: [
+        v("C7", "Forma C7", "x-3-2-3-1-0", [null, "Do", "Mi", "Sib", "Do", "Mi"], 1, null),
+        v("A7", "Forma A7", "x-3-5-3-5-3", [null, "Do", "Sol", "Sib", "Mi", "Sol"], 3, { fret: 3, from: 1, to: 5 }),
+        v("G7", "Forma G7", "8-7-5-5-5-6", ["Do", "Mi", "Sol", "Do", "Mi", "Sib"], 5, { fret: 5, from: 2, to: 4 }),
+        v("E7", "Forma E7", "8-10-8-9-8-8", ["Do", "Sol", "Sib", "Mi", "Sol", "Do"], 8, { fret: 8, from: 0, to: 5 }),
+        v("D7", "Forma D7", "x-x-10-12-11-12", [null, null, "Do", "Sol", "Sib", "Mi"], 10, null),
+        null
+      ]
+    },
+    {
+      id: "re-7",
+      sectionId: "dom7-nat",
+      nameEs: "Re7",
+      altEs: null,
+      nameEn: "D7",
+      altEn: null,
+      rootEs: "Re",
+      rootPitch: 2,
+      quality: "dom7",
+      chordNotesEs: ["Re", "Fa#", "La", "Do"],
+      voicings: [
+        v("C7", "Forma C7", "x-5-4-5-3-x", [null, "Re", "Fa#", "Do", "Re", null], 3, null),
+        v("A7", "Forma A7", "x-5-7-5-7-5", [null, "Re", "La", "Do", "Fa#", "La"], 5, { fret: 5, from: 1, to: 5 }),
+        v("G7", "Forma G7", "10-9-7-7-7-8", ["Re", "Fa#", "La", "Re", "Fa#", "Do"], 7, { fret: 7, from: 2, to: 4 }),
+        v("E7", "Forma E7", "10-12-10-11-10-10", ["Re", "La", "Do", "Fa#", "La", "Re"], 10, { fret: 10, from: 0, to: 5 }),
+        v("D7", "Forma D7", "x-x-0-2-1-2", [null, null, "Re", "La", "Do", "Fa#"], 1, null),
+        v("Alt", "Alternativa", "x-x-12-14-13-14", [null, null, "Re", "La", "Do", "Fa#"], 12, null)
+      ]
+    },
+    {
+      id: "mi-7",
+      sectionId: "dom7-nat",
+      nameEs: "Mi7",
+      altEs: null,
+      nameEn: "E7",
+      altEn: null,
+      rootEs: "Mi",
+      rootPitch: 4,
+      quality: "dom7",
+      chordNotesEs: ["Mi", "Sol#", "Si", "Re"],
+      voicings: [
+        v("C7", "Forma C7", "x-7-6-7-5-x", [null, "Mi", "Sol#", "Re", "Mi", null], 5, null),
+        v("A7", "Forma A7", "x-7-9-7-9-7", [null, "Mi", "Si", "Re", "Sol#", "Si"], 7, { fret: 7, from: 1, to: 5 }),
+        v("G7", "Forma G7", "12-11-9-9-9-10", ["Mi", "Sol#", "Si", "Mi", "Sol#", "Re"], 9, { fret: 9, from: 2, to: 4 }),
+        v("E7", "Forma E7", "0-2-0-1-0-0", ["Mi", "Si", "Re", "Sol#", "Si", "Mi"], 1, null),
+        v("D7", "Forma D7", "x-x-2-4-3-4", [null, null, "Mi", "Si", "Re", "Sol#"], 2, null),
+        v("Alt", "Alternativa", "0-2-2-1-3-0", ["Mi", "Si", "Mi", "Sol#", "Re", "Mi"], 1, null)
+      ]
+    },
+    {
+      id: "fa-7",
+      sectionId: "dom7-nat",
+      nameEs: "Fa7",
+      altEs: null,
+      nameEn: "F7",
+      altEn: null,
+      rootEs: "Fa",
+      rootPitch: 5,
+      quality: "dom7",
+      chordNotesEs: ["Fa", "La", "Do", "Mib"],
+      voicings: [
+        v("C7", "Forma C7", "x-8-7-8-6-x", [null, "Fa", "La", "Mib", "Fa", null], 6, null),
+        v("A7", "Forma A7", "x-8-10-8-10-8", [null, "Fa", "Do", "Mib", "La", "Do"], 8, { fret: 8, from: 1, to: 5 }),
+        v("G7", "Forma G7", "13-12-10-10-10-11", ["Fa", "La", "Do", "Fa", "La", "Mib"], 10, { fret: 10, from: 2, to: 4 }),
+        v("E7", "Forma E7", "1-3-1-2-1-1", ["Fa", "Do", "Mib", "La", "Do", "Fa"], 1, { fret: 1, from: 0, to: 5 }),
+        v("D7", "Forma D7", "x-x-3-5-4-5", [null, null, "Fa", "Do", "Mib", "La"], 3, null),
+        null
+      ]
+    },
+    {
+      id: "sol-7",
+      sectionId: "dom7-nat",
+      nameEs: "Sol7",
+      altEs: null,
+      nameEn: "G7",
+      altEn: null,
+      rootEs: "Sol",
+      rootPitch: 7,
+      quality: "dom7",
+      chordNotesEs: ["Sol", "Si", "Re", "Fa"],
+      voicings: [
+        v("C7", "Forma C7", "x-10-9-10-8-x", [null, "Sol", "Si", "Fa", "Sol", null], 8, null),
+        v("A7", "Forma A7", "x-10-12-10-12-10", [null, "Sol", "Re", "Fa", "Si", "Re"], 10, { fret: 10, from: 1, to: 5 }),
+        v("G7", "Forma G7", "3-2-0-0-0-1", ["Sol", "Si", "Re", "Sol", "Si", "Fa"], 1, null),
+        v("E7", "Forma E7", "3-5-3-4-3-3", ["Sol", "Re", "Fa", "Si", "Re", "Sol"], 3, { fret: 3, from: 0, to: 5 }),
+        v("D7", "Forma D7", "x-x-5-7-6-7", [null, null, "Sol", "Re", "Fa", "Si"], 5, null),
+        v("Alt", "Alternativa", "3-5-3-4-6-3", ["Sol", "Re", "Fa", "Si", "Fa", "Sol"], 3, { fret: 3, from: 0, to: 5 })
+      ]
+    },
+    {
+      id: "la-7",
+      sectionId: "dom7-nat",
+      nameEs: "La7",
+      altEs: null,
+      nameEn: "A7",
+      altEn: null,
+      rootEs: "La",
+      rootPitch: 9,
+      quality: "dom7",
+      chordNotesEs: ["La", "Do#", "Mi", "Sol"],
+      voicings: [
+        v("C7", "Forma C7", "x-12-11-12-10-x", [null, "La", "Do#", "Sol", "La", null], 10, null),
+        v("A7", "Forma A7", "x-0-2-0-2-0", [null, "La", "Mi", "Sol", "Do#", "Mi"], 1, null),
+        v("G7", "Forma G7", "5-4-2-2-2-3", ["La", "Do#", "Mi", "La", "Do#", "Sol"], 2, { fret: 2, from: 2, to: 4 }),
+        v("E7", "Forma E7", "5-7-5-6-5-5", ["La", "Mi", "Sol", "Do#", "Mi", "La"], 5, { fret: 5, from: 0, to: 5 }),
+        v("D7", "Forma D7", "x-x-7-9-8-9", [null, null, "La", "Mi", "Sol", "Do#"], 7, null),
+        v("Alt", "Alternativa", "x-0-2-2-2-3", [null, "La", "Mi", "La", "Do#", "Sol"], 1, { fret: 2, from: 2, to: 4 })
+      ]
+    },
+    {
+      id: "si-7",
+      sectionId: "dom7-nat",
+      nameEs: "Si7",
+      altEs: null,
+      nameEn: "B7",
+      altEn: null,
+      rootEs: "Si",
+      rootPitch: 11,
+      quality: "dom7",
+      chordNotesEs: ["Si", "Re#", "Fa#", "La"],
+      voicings: [
+        v("C7", "Forma C7", "x-14-13-14-12-x", [null, "Si", "Re#", "La", "Si", null], 12, null),
+        v("A7", "Forma A7", "x-2-4-2-4-2", [null, "Si", "Fa#", "La", "Re#", "Fa#"], 1, { fret: 2, from: 1, to: 5 }),
+        v("G7", "Forma G7", "7-6-4-4-4-5", ["Si", "Re#", "Fa#", "Si", "Re#", "La"], 4, { fret: 4, from: 2, to: 4 }),
+        v("E7", "Forma E7", "7-9-7-8-7-7", ["Si", "Fa#", "La", "Re#", "Fa#", "Si"], 7, { fret: 7, from: 0, to: 5 }),
+        v("D7", "Forma D7", "x-x-9-11-10-11", [null, null, "Si", "Fa#", "La", "Re#"], 9, null),
+        v("Alt", "Alternativa", "x-2-1-2-0-2", [null, "Si", "Re#", "La", "Si", "Fa#"], 1, null)
+      ]
+    },
+
+    // =========================================================
+    // 6. ACORDES SÉPTIMA SOSTENIDOS / BEMOLES (#7 / ♭7)
+    // =========================================================
+    {
+      id: "reb-7",
+      sectionId: "dom7-acc",
+      nameEs: "Do#7",
+      altEs: "Reb7",
+      nameEn: "C#7",
+      altEn: "D♭7",
+      rootEs: "Reb",
+      rootPitch: 1,
+      quality: "dom7",
+      chordNotesEs: ["Reb", "Fa", "Lab", "Si"],
+      noteTip: "En Reb7 la séptima se escribe en teoría Dob; aquí aparece como Si, que es el mismo sonido.",
+      voicings: [
+        v("C7", "Forma C7", "x-4-3-4-2-x", [null, "Reb", "Fa", "Si", "Reb", null], 1, null),
+        v("A7", "Forma A7", "x-4-6-4-6-4", [null, "Reb", "Lab", "Si", "Fa", "Lab"], 4, { fret: 4, from: 1, to: 5 }),
+        v("G7", "Forma G7", "9-8-6-6-6-7", ["Reb", "Fa", "Lab", "Reb", "Fa", "Si"], 6, { fret: 6, from: 2, to: 4 }),
+        v("E7", "Forma E7", "9-11-9-10-9-9", ["Reb", "Lab", "Si", "Fa", "Lab", "Reb"], 9, { fret: 9, from: 0, to: 5 }),
+        v("D7", "Forma D7", "x-x-11-13-12-13", [null, null, "Reb", "Lab", "Si", "Fa"], 11, null),
+        null
+      ]
+    },
+    {
+      id: "mib-7",
+      sectionId: "dom7-acc",
+      nameEs: "Re#7",
+      altEs: "Mib7",
+      nameEn: "D#7",
+      altEn: "E♭7",
+      rootEs: "Mib",
+      rootPitch: 3,
+      quality: "dom7",
+      chordNotesEs: ["Mib", "Sol", "Sib", "Reb"],
+      voicings: [
+        v("C7", "Forma C7", "x-6-5-6-4-x", [null, "Mib", "Sol", "Reb", "Mib", null], 4, null),
+        v("A7", "Forma A7", "x-6-8-6-8-6", [null, "Mib", "Sib", "Reb", "Sol", "Sib"], 6, { fret: 6, from: 1, to: 5 }),
+        v("G7", "Forma G7", "11-10-8-8-8-9", ["Mib", "Sol", "Sib", "Mib", "Sol", "Reb"], 8, { fret: 8, from: 2, to: 4 }),
+        v("E7", "Forma E7", "11-13-11-12-11-11", ["Mib", "Sib", "Reb", "Sol", "Sib", "Mib"], 11, { fret: 11, from: 0, to: 5 }),
+        v("D7", "Forma D7", "x-x-1-3-2-3", [null, null, "Mib", "Sib", "Reb", "Sol"], 1, null),
+        null
+      ]
+    },
+    {
+      id: "fas-7",
+      sectionId: "dom7-acc",
+      nameEs: "Fa#7",
+      altEs: "Solb7",
+      nameEn: "F#7",
+      altEn: "G♭7",
+      rootEs: "Fa#",
+      rootPitch: 6,
+      quality: "dom7",
+      chordNotesEs: ["Fa#", "La#", "Do#", "Mi"],
+      voicings: [
+        v("C7", "Forma C7", "x-9-8-9-7-x", [null, "Fa#", "La#", "Mi", "Fa#", null], 7, null),
+        v("A7", "Forma A7", "x-9-11-9-11-9", [null, "Fa#", "Do#", "Mi", "La#", "Do#"], 9, { fret: 9, from: 1, to: 5 }),
+        v("G7", "Forma G7", "14-13-11-11-11-12", ["Fa#", "La#", "Do#", "Fa#", "La#", "Mi"], 11, { fret: 11, from: 2, to: 4 }),
+        v("E7", "Forma E7", "2-4-2-3-2-2", ["Fa#", "Do#", "Mi", "La#", "Do#", "Fa#"], 1, { fret: 2, from: 0, to: 5 }),
+        v("D7", "Forma D7", "x-x-4-6-5-6", [null, null, "Fa#", "Do#", "Mi", "La#"], 4, null),
+        null
+      ]
+    },
+    {
+      id: "lab-7",
+      sectionId: "dom7-acc",
+      nameEs: "Sol#7",
+      altEs: "Lab7",
+      nameEn: "G#7",
+      altEn: "A♭7",
+      rootEs: "Lab",
+      rootPitch: 8,
+      quality: "dom7",
+      chordNotesEs: ["Lab", "Do", "Mib", "Solb"],
+      voicings: [
+        v("C7", "Forma C7", "x-11-10-11-9-x", [null, "Lab", "Do", "Solb", "Lab", null], 9, null),
+        v("A7", "Forma A7", "x-11-13-11-13-11", [null, "Lab", "Mib", "Solb", "Do", "Mib"], 11, { fret: 11, from: 1, to: 5 }),
+        v("G7", "Forma G7", "4-3-1-1-1-2", ["Lab", "Do", "Mib", "Lab", "Do", "Solb"], 1, { fret: 1, from: 2, to: 4 }),
+        v("E7", "Forma E7", "4-6-4-5-4-4", ["Lab", "Mib", "Solb", "Do", "Mib", "Lab"], 4, { fret: 4, from: 0, to: 5 }),
+        v("D7", "Forma D7", "x-x-6-8-7-8", [null, null, "Lab", "Mib", "Solb", "Do"], 6, null),
+        null
+      ]
+    },
+    {
+      id: "sib-7",
+      sectionId: "dom7-acc",
+      nameEs: "La#7",
+      altEs: "Sib7",
+      nameEn: "A#7",
+      altEn: "B♭7",
+      rootEs: "Sib",
+      rootPitch: 10,
+      quality: "dom7",
+      chordNotesEs: ["Sib", "Re", "Fa", "Lab"],
+      voicings: [
+        v("C7", "Forma C7", "x-13-12-13-11-x", [null, "Sib", "Re", "Lab", "Sib", null], 11, null),
+        v("A7", "Forma A7", "x-1-3-1-3-1", [null, "Sib", "Fa", "Lab", "Re", "Fa"], 1, { fret: 1, from: 1, to: 5 }),
+        v("G7", "Forma G7", "6-5-3-3-3-4", ["Sib", "Re", "Fa", "Sib", "Re", "Lab"], 3, { fret: 3, from: 2, to: 4 }),
+        v("E7", "Forma E7", "6-8-6-7-6-6", ["Sib", "Fa", "Lab", "Re", "Fa", "Sib"], 6, { fret: 6, from: 0, to: 5 }),
+        v("D7", "Forma D7", "x-x-8-10-9-10", [null, null, "Sib", "Fa", "Lab", "Re"], 8, null),
+        null
+      ]
+    }
+  ];
+
+  const GUIDE_TIPS = [
+    "Las cinco primeras columnas son las formas CAGED; la última muestra una digitación alternativa o una octava aguda.",
+    "El guion (—) indica que no se incluye una alternativa para ese acorde.",
+    "Sostenidos y bemoles suenan igual: Do# = Reb, Re# = Mib, Fa# = Solb, Sol# = Lab, La# = Sib.",
+    "En la forma C7 se omite la quinta. Es una digitación habitual y el acorde sigue siendo correcto.",
+    "En Reb7 la séptima se escribe en teoría Dob; aquí aparece como Si, que es el mismo sonido."
+  ];
+
+  const PROGRESSION_PRESETS = [
+    {
+      name: "Círculo de Do",
+      tag: "Clásico",
+      bpm: 88,
+      items: [
+        { chordId: "do-maj", voicingIndex: 0 },
+        { chordId: "la-min", voicingIndex: 1 },
+        { chordId: "re-min", voicingIndex: 4 },
+        { chordId: "sol-7", voicingIndex: 2 }
+      ]
+    },
+    {
+      name: "Pop en Sol",
+      tag: "Acústico",
+      bpm: 96,
+      items: [
+        { chordId: "sol-maj", voicingIndex: 2 },
+        { chordId: "re-maj", voicingIndex: 4 },
+        { chordId: "mi-min", voicingIndex: 3 },
+        { chordId: "do-maj", voicingIndex: 0 }
+      ]
+    },
+    {
+      name: "Blues en Mi",
+      tag: "Blues",
+      bpm: 92,
+      items: [
+        { chordId: "mi-7", voicingIndex: 3 },
+        { chordId: "la-7", voicingIndex: 1 },
+        { chordId: "mi-7", voicingIndex: 3 },
+        { chordId: "si-7", voicingIndex: 5 }
+      ]
+    },
+    {
+      name: "Cadencia Andaluza",
+      tag: "Flamenco / Rock",
+      bpm: 100,
+      items: [
+        { chordId: "la-min", voicingIndex: 1 },
+        { chordId: "sol-maj", voicingIndex: 2 },
+        { chordId: "fa-maj", voicingIndex: 3 },
+        { chordId: "mi-maj", voicingIndex: 3 }
+      ]
+    }
+  ];
+
+  global.GUITAR_DICT_DATA = {
+    STRINGS_INFO,
+    NOTE_MAP,
+    NOTE_SEMITONE,
+    SECTIONS,
+    CHORDS,
+    GUIDE_TIPS,
+    PROGRESSION_PRESETS
+  };
+})(window);
+
+  </script>
+  <script>
+/**
+ * Motor de Audio de Guitarra (Síntesis física Karplus-Strong + Resonancia de Caja)
+ * Genera sonido realista de guitarra acústica, clásica (nylon) y eléctrica limpia
+ * 100% en el navegador usando Web Audio API (sin archivos externos).
+ */
+(function (global) {
+  "use strict";
+
+  const TONE_PROFILES = {
+    acoustic: {
+      label: "Acústica (Acero)",
+      duration: 2.7,
+      dampingBase: 0.44,
+      decayBase: 0.9964,
+      brightness: 0.85,
+      pickPosRatio: 0.16,
+      bodyGain: 3.5,
+      presenceFreq: 2600,
+      presenceGain: 2.2,
+      wetMix: 0.16
+    },
+    nylon: {
+      label: "Clásica (Nylon)",
+      duration: 2.5,
+      dampingBase: 0.64,
+      decayBase: 0.9948,
+      brightness: 0.46,
+      pickPosRatio: 0.24,
+      bodyGain: 4.2,
+      presenceFreq: 1800,
+      presenceGain: -1.8,
+      wetMix: 0.18
+    },
+    electric: {
+      label: "Eléctrica Limpia",
+      duration: 3.0,
+      dampingBase: 0.28,
+      decayBase: 0.9974,
+      brightness: 0.92,
+      pickPosRatio: 0.13,
+      bodyGain: 1.5,
+      presenceFreq: 3100,
+      presenceGain: 3.2,
+      wetMix: 0.22
+    }
+  };
+
+  const STRUM_SPEEDS = {
+    slow: { downMs: 48, upMs: 40, arpMs: 210 },
+    normal: { downMs: 28, upMs: 22, arpMs: 145 },
+    fast: { downMs: 15, upMs: 12, arpMs: 95 }
+  };
+
+  class GuitarAudioEngine {
+    constructor() {
+      this.ctx = null;
+      this.masterGain = null;
+      this.bodyChainInput = null;
+      this.presenceFilter = null;
+      this.bodyLowFilter = null;
+      this.wetGain = null;
+      this.dryGain = null;
+      this.bufferCache = new Map();
+      this.activeStringNodes = new Array(6).fill(null);
+      this.scheduledTimers = [];
+      this.tone = "acoustic";
+      this.strumSpeed = "normal";
+      this.volume = 0.85;
+      this.isMuted = false;
+    }
+
+    ensureContext() {
+      if (!this.ctx) {
+        const AudioCtx = global.AudioContext || global.webkitAudioContext;
+        if (!AudioCtx) return null;
+        this.ctx = new AudioCtx();
+        this._buildMasterChain();
+      }
+      if (this.ctx.state === "suspended") {
+        this.ctx.resume().catch(() => {});
+      }
+      return this.ctx;
+    }
+
+    _buildMasterChain() {
+      const ctx = this.ctx;
+
+      // Entrada de cuerdas -> Ecualizador de caja de resonancia -> Compresor suave -> Master
+      this.bodyChainInput = ctx.createGain();
+      this.bodyChainInput.gain.value = 1.0;
+
+      const hp = ctx.createBiquadFilter();
+      hp.type = "highpass";
+      hp.frequency.value = 65;
+
+      // Resonancia principal de boca / aire (Helmholtz ~105Hz)
+      this.bodyLowFilter = ctx.createBiquadFilter();
+      this.bodyLowFilter.type = "peaking";
+      this.bodyLowFilter.frequency.value = 108;
+      this.bodyLowFilter.Q.value = 1.3;
+      this.bodyLowFilter.gain.value = 3.5;
+
+      // Resonancia de tapa armónica (~215Hz)
+      const woodPeak = ctx.createBiquadFilter();
+      woodPeak.type = "peaking";
+      woodPeak.frequency.value = 215;
+      woodPeak.Q.value = 1.6;
+      woodPeak.gain.value = 2.4;
+
+      // Limpieza de medios turbios (~410Hz)
+      const mudCut = ctx.createBiquadFilter();
+      mudCut.type = "peaking";
+      mudCut.frequency.value = 410;
+      mudCut.Q.value = 1.1;
+      mudCut.gain.value = -2.4;
+
+      // Brillo / presencia de púa o dedos
+      this.presenceFilter = ctx.createBiquadFilter();
+      this.presenceFilter.type = "peaking";
+      this.presenceFilter.frequency.value = 2600;
+      this.presenceFilter.Q.value = 0.9;
+      this.presenceFilter.gain.value = 2.2;
+
+      // Compresor suave para evitar picos al rasguear 6 cuerdas juntas
+      const compressor = ctx.createDynamicsCompressor();
+      compressor.threshold.value = -14;
+      compressor.knee.value = 16;
+      compressor.ratio.value = 3.2;
+      compressor.attack.value = 0.004;
+      compressor.release.value = 0.16;
+
+      // Reverb acústica sutil (sala de madera)
+      const convolver = ctx.createConvolver();
+      convolver.buffer = this._createRoomImpulse(ctx, 0.65);
+
+      this.dryGain = ctx.createGain();
+      this.dryGain.gain.value = 0.88;
+
+      this.wetGain = ctx.createGain();
+      this.wetGain.gain.value = 0.16;
+
+      this.masterGain = ctx.createGain();
+      this.masterGain.gain.value = this.isMuted ? 0 : this.volume;
+
+      this.bodyChainInput
+        .connect(hp)
+        .connect(this.bodyLowFilter)
+        .connect(woodPeak)
+        .connect(mudCut)
+        .connect(this.presenceFilter);
+
+      this.presenceFilter.connect(this.dryGain);
+      this.presenceFilter.connect(convolver);
+      convolver.connect(this.wetGain);
+
+      this.dryGain.connect(compressor);
+      this.wetGain.connect(compressor);
+      compressor.connect(this.masterGain);
+      this.masterGain.connect(ctx.destination);
+
+      this._applyToneFilters();
+    }
+
+    _createRoomImpulse(ctx, durationSec) {
+      const length = Math.floor(ctx.sampleRate * durationSec);
+      const impulse = ctx.createBuffer(2, length, ctx.sampleRate);
+      for (let ch = 0; ch < 2; ch++) {
+        const data = impulse.getChannelData(ch);
+        let lp = 0;
+        for (let i = 0; i < length; i++) {
+          const t = i / length;
+          const env = Math.pow(1 - t, 3.2);
+          const white = Math.random() * 2 - 1;
+          lp = lp * 0.65 + white * 0.35;
+          data[i] = lp * env * 0.45;
+        }
+      }
+      return impulse;
+    }
+
+    _applyToneFilters() {
+      if (!this.ctx) return;
+      const p = TONE_PROFILES[this.tone] || TONE_PROFILES.acoustic;
+      const now = this.ctx.currentTime;
+      this.bodyLowFilter.gain.setTargetAtTime(p.bodyGain, now, 0.03);
+      this.presenceFilter.frequency.setTargetAtTime(p.presenceFreq, now, 0.03);
+      this.presenceFilter.gain.setTargetAtTime(p.presenceGain, now, 0.03);
+      this.wetGain.gain.setTargetAtTime(p.wetMix, now, 0.03);
+    }
+
+    setTone(toneName) {
+      if (!TONE_PROFILES[toneName]) return;
+      this.tone = toneName;
+      this._applyToneFilters();
+    }
+
+    setStrumSpeed(speed) {
+      if (STRUM_SPEEDS[speed]) {
+        this.strumSpeed = speed;
+      }
+    }
+
+    setVolume(val) {
+      this.volume = Math.max(0, Math.min(1, val));
+      if (this.masterGain && this.ctx) {
+        this.masterGain.gain.setTargetAtTime(this.isMuted ? 0 : this.volume, this.ctx.currentTime, 0.02);
+      }
+    }
+
+    /**
+     * Genera (o recupera en caché) un AudioBuffer sintetizado con Karplus-Strong
+     * para la cuerda stringIdx (0=6ª Mi grave .. 5=1ª Mi agudo) y traste fret.
+     */
+    _getStringBuffer(stringIdx, fret) {
+      const key = `${this.tone}:${stringIdx}:${fret}`;
+      if (this.bufferCache.has(key)) {
+        return this.bufferCache.get(key);
+      }
+
+      const ctx = this.ctx;
+      const sr = ctx.sampleRate;
+      const profile = TONE_PROFILES[this.tone] || TONE_PROFILES.acoustic;
+      const openFreq = global.GUITAR_DICT_DATA.STRINGS_INFO[stringIdx].freq;
+      const freq = openFreq * Math.pow(2, fret / 12);
+
+      const length = Math.floor(sr * profile.duration);
+      const buffer = ctx.createBuffer(1, length, sr);
+      const out = buffer.getChannelData(0);
+
+      // Longitud fraccional de retardo para afinación exacta incluso en trastes altos (12-15)
+      const exactDelay = sr / freq;
+      const delayInt = Math.floor(exactDelay);
+      const frac = exactDelay - delayInt;
+
+      // Buffer circular del modelo de cuerda
+      const ringSize = delayInt + 2;
+      const ring = new Float32Array(ringSize);
+
+      // Excitación inicial: ruido filtrado + filtro peine de posición de púa
+      const noise = new Float32Array(ringSize);
+      let lpState = 0;
+      const bright = profile.brightness - stringIdx * 0.03;
+      const a = Math.max(0.15, Math.min(0.95, bright));
+      for (let i = 0; i < ringSize; i++) {
+        const w = Math.random() * 2 - 1;
+        lpState = a * w + (1 - a) * lpState;
+        noise[i] = lpState;
+      }
+
+      const pickOffset = Math.max(1, Math.round(delayInt * profile.pickPosRatio));
+      for (let i = 0; i < ringSize; i++) {
+        const delayed = i >= pickOffset ? noise[i - pickOffset] : 0;
+        // Mezcla suave del peine para cuerpo sin sonar demasiado nasal
+        ring[i] = (noise[i] - 0.55 * delayed) * 0.78;
+      }
+
+      // Parámetros de amortiguación según cuerda (graves decaen más lento, agudas más rápido)
+      const stringFactor = stringIdx / 5; // 0 (6ª) .. 1 (1ª)
+      const fretFactor = Math.min(1, fret / 15);
+      const decay = profile.decayBase - stringFactor * 0.0014 - fretFactor * 0.0012;
+      const damp = Math.max(0.18, Math.min(0.76, profile.dampingBase + stringFactor * 0.08));
+
+      let writeIdx = 0;
+      let prevSample = 0;
+      let bodyEnv = 1;
+
+      for (let i = 0; i < length; i++) {
+        const readIdx1 = (writeIdx + 1) % ringSize;
+        const readIdx2 = (writeIdx + 2) % ringSize;
+        // Interpolación lineal fraccional para afinación precisa
+        const delayedSample = ring[readIdx1] * (1 - frac) + ring[readIdx2] * frac;
+
+        // Filtro pasa-bajos de pérdida en puente/cejuela
+        const filtered = ((1 - damp) * delayedSample + damp * prevSample) * decay;
+        prevSample = delayedSample;
+
+        ring[writeIdx] = filtered;
+
+        // Ligero ataque redondeado en primeros 2ms para evitar clic digital
+        const attack = i < Math.floor(sr * 0.0022) ? i / (sr * 0.0022) : 1;
+        // Desvanecimiento suave al final del buffer
+        if (i > length - sr * 0.15) {
+          bodyEnv = (length - i) / (sr * 0.15);
+        }
+
+        out[i] = delayedSample * attack * bodyEnv;
+        writeIdx = (writeIdx + 1) % ringSize;
+      }
+
+      // Limitar tamaño de caché para cuidar memoria en móviles
+      if (this.bufferCache.size > 160) {
+        const firstKey = this.bufferCache.keys().next().value;
+        this.bufferCache.delete(firstKey);
+      }
+      this.bufferCache.set(key, buffer);
+      return buffer;
+    }
+
+    /**
+     * Detiene notas programadas pendientes (ej. al cambiar rápido de acorde o detener arpegio).
+     */
+    clearScheduled() {
+      while (this.scheduledTimers.length) {
+        clearTimeout(this.scheduledTimers.pop());
+      }
+    }
+
+    /**
+     * Silencia suavemente todas las cuerdas que están sonando (como apoyar la palma).
+     */
+    dampAll(fadeSec = 0.03) {
+      this.clearScheduled();
+      if (!this.ctx) return;
+      const now = this.ctx.currentTime;
+      for (let s = 0; s < 6; s++) {
+        const active = this.activeStringNodes[s];
+        if (active) {
+          try {
+            active.gain.gain.cancelScheduledValues(now);
+            active.gain.gain.setValueAtTime(active.gain.gain.value, now);
+            active.gain.gain.linearRampToValueAtTime(0.0001, now + fadeSec);
+            active.source.stop(now + fadeSec + 0.02);
+          } catch (_) {}
+          this.activeStringNodes[s] = null;
+        }
+      }
+    }
+
+    /**
+     * Toca una sola cuerda en un traste específico.
+     */
+    pluckString(stringIdx, fret, gainScale = 0.42, delaySec = 0) {
+      if (fret === null || fret === undefined) return;
+      const ctx = this.ensureContext();
+      if (!ctx) return;
+
+      const startTime = ctx.currentTime + delaySec;
+
+      // Apagar la voz previa en la misma cuerda (una cuerda física solo produce una nota a la vez)
+      const prev = this.activeStringNodes[stringIdx];
+      if (prev) {
+        try {
+          prev.gain.gain.cancelScheduledValues(startTime);
+          prev.gain.gain.setValueAtTime(Math.max(0.0001, prev.gain.gain.value), startTime);
+          prev.gain.gain.linearRampToValueAtTime(0.0001, startTime + 0.016);
+          prev.source.stop(startTime + 0.025);
+        } catch (_) {}
+      }
+
+      const buffer = this._getStringBuffer(stringIdx, fret);
+      const source = ctx.createBufferSource();
+      source.buffer = buffer;
+
+      // Balance natural entre cuerdas graves y agudas
+      const stringBalance = [0.86, 0.9, 0.95, 1.0, 1.0, 0.96][stringIdx] || 0.95;
+
+      const gain = ctx.createGain();
+      gain.gain.setValueAtTime(gainScale * stringBalance, startTime);
+
+      // Ligera panorámica estéreo natural (graves un poco a la izq, agudas a la der)
+      let outputNode = gain;
+      if (ctx.createStereoPanner) {
+        const pan = ctx.createStereoPanner();
+        pan.pan.value = -0.18 + (stringIdx / 5) * 0.36;
+        gain.connect(pan);
+        pan.connect(this.bodyChainInput);
+      } else {
+        gain.connect(this.bodyChainInput);
+      }
+
+      source.connect(outputNode === gain ? gain : gain);
+      source.start(startTime);
+
+      this.activeStringNodes[stringIdx] = { source, gain };
+      source.onended = () => {
+        if (this.activeStringNodes[stringIdx] && this.activeStringNodes[stringIdx].source === source) {
+          this.activeStringNodes[stringIdx] = null;
+        }
+      };
+    }
+
+    /**
+     * Toca un acorde completo con rasgueo hacia abajo, hacia arriba o arpegio.
+     * onStringPlay(stringIdx, fret) se dispara en sincronía visual cuando suena cada cuerda.
+     */
+    playChord(frets, options = {}) {
+      const ctx = this.ensureContext();
+      if (!ctx) return;
+
+      const mode = options.mode || "down"; // "down" | "up" | "arpeggio"
+      const speedCfg = STRUM_SPEEDS[options.speed || this.strumSpeed] || STRUM_SPEEDS.normal;
+      const onStringPlay = typeof options.onStringPlay === "function" ? options.onStringPlay : null;
+
+      this.clearScheduled();
+      this.dampAll(0.025);
+
+      // Lista de cuerdas activas en el orden correspondiente
+      const activeStrings = [];
+      if (mode === "up") {
+        for (let s = 5; s >= 0; s--) {
+          if (frets[s] !== null && frets[s] !== undefined) activeStrings.push(s);
+        }
+      } else {
+        for (let s = 0; s < 6; s++) {
+          if (frets[s] !== null && frets[s] !== undefined) activeStrings.push(s);
+        }
+      }
+
+      if (activeStrings.length === 0) return;
+
+      const stepMs =
+        mode === "arpeggio"
+          ? speedCfg.arpMs
+          : mode === "up"
+          ? speedCfg.upMs
+          : speedCfg.downMs;
+
+      const baseGain = mode === "arpeggio" ? 0.52 : 0.38;
+
+      activeStrings.forEach((s, idx) => {
+        // Micro-humanización en el rasgueo (±3ms)
+        const jitter = mode === "arpeggio" ? 0 : (Math.random() - 0.5) * 4;
+        const delayMs = Math.max(0, idx * stepMs + jitter);
+        const gainJitter = 0.94 + Math.random() * 0.12;
+
+        // Programar audio con precisión de Web Audio y callback visual con setTimeout
+        this.pluckString(s, frets[s], baseGain * gainJitter, 0.02 + delayMs / 1000);
+
+        if (onStringPlay) {
+          const timer = setTimeout(() => {
+            onStringPlay(s, frets[s]);
+          }, delayMs + 12);
+          this.scheduledTimers.push(timer);
+        }
+      });
+    }
+  }
+
+  global.GuitarAudioEngine = GuitarAudioEngine;
+  global.GUITAR_TONE_PROFILES = TONE_PROFILES;
+})(window);
+
+  </script>
+  <script>
+/**
+ * Controlador principal de la interfaz del Diccionario Visual de Acordes en Guitarra.
+ */
+(function (global) {
+  "use strict";
+
+  const DATA = global.GUITAR_DICT_DATA;
+  const audio = new global.GuitarAudioEngine();
+
+  const ROOT_FILTERS = [
+    { key: "all", labelEs: "Todas", labelEn: "All", pitch: null },
+    { key: "0", labelEs: "Do", labelEn: "C", pitch: 0 },
+    { key: "1", labelEs: "Do#/Reb", labelEn: "C#/D♭", pitch: 1 },
+    { key: "2", labelEs: "Re", labelEn: "D", pitch: 2 },
+    { key: "3", labelEs: "Re#/Mib", labelEn: "D#/E♭", pitch: 3 },
+    { key: "4", labelEs: "Mi", labelEn: "E", pitch: 4 },
+    { key: "5", labelEs: "Fa", labelEn: "F", pitch: 5 },
+    { key: "6", labelEs: "Fa#/Solb", labelEn: "F#/G♭", pitch: 6 },
+    { key: "7", labelEs: "Sol", labelEn: "G", pitch: 7 },
+    { key: "8", labelEs: "Sol#/Lab", labelEn: "G#/A♭", pitch: 8 },
+    { key: "9", labelEs: "La", labelEn: "A", pitch: 9 },
+    { key: "10", labelEs: "La#/Sib", labelEn: "A#/B♭", pitch: 10 },
+    { key: "11", labelEs: "Si", labelEn: "B", pitch: 11 }
+  ];
+
+  const state = {
+    notation: "es", // "es" | "en" | "both"
+    sectionFilter: "all",
+    rootPitchFilter: null,
+    shapeFilter: "all",
+    searchQuery: "",
+    selectedChordId: "do-maj",
+    selectedVoicingIdx: 0,
+    stageView: "diagram", // "diagram" | "neck"
+    progression: [],
+    progPlaying: false,
+    progTimer: null,
+    progTimers: [],
+    progStepIdx: 0,
+    bpm: 88,
+    rhythm: "ballad"
+  };
+
+  // Referencias DOM
+  const els = {};
+
+  function cacheElements() {
+    els.notationToggle = document.getElementById("notationToggle");
+    els.toneToggle = document.getElementById("toneToggle");
+    els.searchInput = document.getElementById("searchInput");
+    els.clearSearchBtn = document.getElementById("clearSearchBtn");
+    els.resultsCounter = document.getElementById("resultsCounter");
+    els.sectionTabs = document.getElementById("sectionTabs");
+    els.rootFilterChips = document.getElementById("rootFilterChips");
+    els.shapeFilterChips = document.getElementById("shapeFilterChips");
+    els.dictionaryContainer = document.getElementById("dictionaryContainer");
+    els.guideTipsList = document.getElementById("guideTipsList");
+
+    // Stage
+    els.guitarStage = document.getElementById("guitarStage");
+    els.stageMobileBackdrop = document.getElementById("stageMobileBackdrop");
+    els.closeStageBtn = document.getElementById("closeStageBtn");
+    els.stageShapePill = document.getElementById("stageShapePill");
+    els.stageQualityPill = document.getElementById("stageQualityPill");
+    els.stageChordName = document.getElementById("stageChordName");
+    els.stageChordNotes = document.getElementById("stageChordNotes");
+    els.stageFretsCode = document.getElementById("stageFretsCode");
+    els.stageViewToggle = document.getElementById("stageViewToggle");
+    els.interactiveDiagramContainer = document.getElementById("interactiveDiagramContainer");
+    els.fullNeckContainer = document.getElementById("fullNeckContainer");
+    els.pluckFeedback = document.getElementById("pluckFeedback");
+    els.btnStrumDown = document.getElementById("btnStrumDown");
+    els.btnStrumUp = document.getElementById("btnStrumUp");
+    els.btnArpeggio = document.getElementById("btnArpeggio");
+    els.btnMuteStrings = document.getElementById("btnMuteStrings");
+    els.speedToggle = document.getElementById("speedToggle");
+    els.volumeSlider = document.getElementById("volumeSlider");
+    els.stringBreakdownPills = document.getElementById("stringBreakdownPills");
+    els.stageVoicingTabs = document.getElementById("stageVoicingTabs");
+    els.stageTipBox = document.getElementById("stageTipBox");
+    els.stageAddProgBtn = document.getElementById("stageAddProgBtn");
+
+    // Mobile Bar
+    els.mobileExpandStageBtn = document.getElementById("mobileExpandStageBtn");
+    els.mobileChordTitle = document.getElementById("mobileChordTitle");
+    els.mobileChordFrets = document.getElementById("mobileChordFrets");
+    els.mobileStrumBtn = document.getElementById("mobileStrumBtn");
+    els.mobileArpBtn = document.getElementById("mobileArpBtn");
+
+    // Tuner Modal
+    els.openTunerBtn = document.getElementById("openTunerBtn");
+    els.tunerModal = document.getElementById("tunerModal");
+    els.closeTunerBtn = document.getElementById("closeTunerBtn");
+    els.tunerStringsGrid = document.getElementById("tunerStringsGrid");
+    els.tunerPlayAllBtn = document.getElementById("tunerPlayAllBtn");
+    els.tunerStopBtn = document.getElementById("tunerStopBtn");
+
+    // Progression Modal
+    els.openProgressionBtn = document.getElementById("openProgressionBtn");
+    els.progressionBadge = document.getElementById("progressionBadge");
+    els.progressionModal = document.getElementById("progressionModal");
+    els.closeProgressionBtn = document.getElementById("closeProgressionBtn");
+    els.presetChips = document.getElementById("presetChips");
+    els.progressionSequence = document.getElementById("progressionSequence");
+    els.progPlayToggleBtn = document.getElementById("progPlayToggleBtn");
+    els.progClearBtn = document.getElementById("progClearBtn");
+    els.progRhythmSelect = document.getElementById("progRhythmSelect");
+    els.bpmSlider = document.getElementById("bpmSlider");
+    els.bpmValue = document.getElementById("bpmValue");
+  }
+
+  // =========================================================================
+  // UTILIDADES DE NOTACIÓN
+  // =========================================================================
+  function formatNote(noteEs) {
+    if (!noteEs) return "";
+    const en = DATA.NOTE_MAP[noteEs] || noteEs;
+    if (state.notation === "en") return en;
+    if (state.notation === "both") return noteEs; // En círculos pequeños mantenemos español y mostramos ambos en etiquetas
+    return noteEs;
+  }
+
+  function formatNoteDetailed(noteEs) {
+    if (!noteEs) return "";
+    const en = DATA.NOTE_MAP[noteEs] || noteEs;
+    if (state.notation === "es") return noteEs;
+    if (state.notation === "en") return en;
+    return `${noteEs} (${en})`;
+  }
+
+  function getChordDisplayName(chord) {
+    const es = chord.altEs ? `${chord.nameEs} / ${chord.altEs}` : chord.nameEs;
+    const en = chord.altEn ? `${chord.nameEn} / ${chord.altEn}` : chord.nameEn;
+    if (state.notation === "es") return { main: es, sub: en };
+    if (state.notation === "en") return { main: en, sub: es };
+    return { main: es, sub: en };
+  }
+
+  function getChordById(id) {
+    return DATA.CHORDS.find((c) => c.id === id) || DATA.CHORDS[0];
+  }
+
+  function getSectionById(id) {
+    return DATA.SECTIONS.find((s) => s.id === id) || DATA.SECTIONS[0];
+  }
+
+  function getActiveSelection() {
+    const chord = getChordById(state.selectedChordId);
+    const voicing = chord.voicings[state.selectedVoicingIdx] || chord.voicings.find(Boolean);
+    return { chord, voicing };
+  }
+
+  // =========================================================================
+  // RENDERIZADO SVG DE DIAPASÓN (MINI Y GRANDE INTERACTIVO)
+  // =========================================================================
+  function renderChordDiagramSVG(chord, voicing, opts = {}) {
+    const large = Boolean(opts.large);
+    const width = large ? 304 : 148;
+    const height = large ? 268 : 142;
+
+    const leftPad = large ? 42 : 22;
+    const rightPad = large ? 28 : 14;
+    const topPad = large ? 44 : 24;
+    const bottomPad = large ? 16 : 8;
+
+    const gridW = width - leftPad - rightPad;
+    const gridH = height - topPad - bottomPad;
+    const stringStep = gridW / 5;
+    const fretRows = 4;
+    const fretStep = gridH / fretRows;
+
+    const startFret = voicing.startFret || 1;
+    const isNut = startFret === 1;
+
+    const xOf = (s) => leftPad + s * stringStep;
+    const yFretLine = (row) => topPad + row * fretStep;
+    const yDotRow = (absFret) => {
+      const rel = absFret - startFret + 1;
+      return topPad + (rel - 0.5) * fretStep;
+    };
+
+    const uid = `${chord.id}-${voicing.shapeKey}-${large ? "lg" : "sm"}`.replace(/[^a-zA-Z0-9_-]/g, "");
+
+    const parts = [];
+    parts.push(
+      `<svg viewBox="0 0 ${width} ${height}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagrama ${chord.nameEs} ${voicing.shapeLabel} trastes ${voicing.fretsStr}">`
+    );
+
+    // Gradientes de madera de palosanto y cuerdas metálicas
+    parts.push(`<defs>
+      <linearGradient id="wood-${uid}" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="${large ? "#3c261a" : "#2d1e15"}"/>
+        <stop offset="100%" stop-color="${large ? "#251710" : "#1d130d"}"/>
+      </linearGradient>
+    </defs>`);
+
+    // Fondo del diapasón
+    parts.push(
+      `<rect x="${leftPad - 4}" y="${topPad}" width="${gridW + 8}" height="${gridH}" rx="${large ? 6 : 3}" fill="url(#wood-${uid})" stroke="rgba(229,174,102,0.2)" stroke-width="1"/>`
+    );
+
+    // Incrustaciones (puntos de nácar sutiles en trastes 3, 5, 7, 9, 12, 15)
+    for (let r = 1; r <= fretRows; r++) {
+      const absFret = startFret + r - 1;
+      if ([3, 5, 7, 9, 15].includes(absFret)) {
+        parts.push(
+          `<circle cx="${leftPad + gridW / 2}" cy="${topPad + (r - 0.5) * fretStep}" r="${large ? 5 : 2.6}" fill="rgba(248, 241, 231, 0.14)"/>`
+        );
+      } else if (absFret === 12) {
+        const cy = topPad + (r - 0.5) * fretStep;
+        parts.push(
+          `<circle cx="${leftPad + gridW * 0.3}" cy="${cy}" r="${large ? 4.5 : 2.3}" fill="rgba(248, 241, 231, 0.16)"/>`,
+          `<circle cx="${leftPad + gridW * 0.7}" cy="${cy}" r="${large ? 4.5 : 2.3}" fill="rgba(248, 241, 231, 0.16)"/>`
+        );
+      }
+    }
+
+    // Trastes horizontales
+    for (let r = 0; r <= fretRows; r++) {
+      const y = yFretLine(r);
+      if (r === 0 && isNut) {
+        // Cejuela de hueso
+        parts.push(
+          `<rect x="${leftPad - 4}" y="${y - (large ? 5 : 3)}" width="${gridW + 8}" height="${large ? 6 : 3.6}" rx="1.5" fill="#f3e8d6"/>`
+        );
+      } else {
+        parts.push(
+          `<line x1="${leftPad - 2}" y1="${y}" x2="${leftPad + gridW + 2}" y2="${y}" stroke="${r === 0 ? "rgba(229,174,102,0.55)" : "rgba(218,199,178,0.34)"}" stroke-width="${large ? 2 : 1.2}"/>`
+        );
+      }
+    }
+
+    // Número de traste inicial a la izquierda (si startFret > 1)
+    if (!isNut) {
+      parts.push(
+        `<text x="${leftPad - (large ? 14 : 8)}" y="${topPad + fretStep * 0.62}" text-anchor="end" fill="#f7be6d" font-family="JetBrains Mono, monospace" font-weight="700" font-size="${large ? 16 : 9.5}">${startFret}</text>`
+      );
+    }
+
+    // Cejilla (barre) si existe
+    if (voicing.barre) {
+      const { fret, from, to } = voicing.barre;
+      const bx1 = xOf(from) - (large ? 10 : 5.5);
+      const bx2 = xOf(to) + (large ? 10 : 5.5);
+      const by = yDotRow(fret);
+      const bh = large ? 22 : 12;
+      parts.push(
+        `<rect x="${bx1}" y="${by - bh / 2}" width="${bx2 - bx1}" height="${bh}" rx="${bh / 2}" fill="rgba(212, 204, 194, 0.42)" stroke="rgba(255,255,255,0.28)" stroke-width="1"/>`
+      );
+    }
+
+    // Cuerdas + notas + áreas táctiles
+    const dotRadius = large ? 15.5 : 8.8;
+    const openRadius = large ? 12.5 : 7.2;
+
+    for (let s = 0; s < 6; s++) {
+      const sx = xOf(s);
+      const fret = voicing.frets[s];
+      const noteEs = voicing.notes[s];
+      const isMuted = fret === null;
+      const isRoot = noteEs && DATA.NOTE_SEMITONE[noteEs] === chord.rootPitch;
+      const strokeW = large ? 2.8 - s * 0.28 : 1.6 - s * 0.14;
+      const stringColor = isMuted
+        ? "rgba(255,255,255,0.16)"
+        : s < 3
+        ? "#d4985a" // entorchado bronce
+        : "#e5dcd2"; // acero brillante
+
+      parts.push(`<g class="svg-string-group" data-string-idx="${s}">`);
+      parts.push(
+        `<line class="svg-string-line" x1="${sx}" y1="${topPad}" x2="${sx}" y2="${topPad + gridH}" stroke="${stringColor}" stroke-width="${strokeW.toFixed(2)}"/>`
+      );
+
+      // Símbolos superiores: X o Al aire (0)
+      const topSymbolY = topPad - (large ? 20 : 11);
+      if (isMuted) {
+        parts.push(
+          `<text x="${sx}" y="${topSymbolY + (large ? 6 : 3.5)}" text-anchor="middle" fill="#f87171" font-weight="800" font-size="${large ? 18 : 10.5}">×</text>`
+        );
+      } else if (fret === 0) {
+        const displayNote = formatNote(noteEs);
+        const fillCol = isRoot ? "#2563eb" : "#181310";
+        const strokeCol = isRoot ? "#93c5fd" : "#f8f1e7";
+        parts.push(
+          `<circle class="svg-note-circle" cx="${sx}" cy="${topSymbolY}" r="${openRadius}" fill="${fillCol}" stroke="${strokeCol}" stroke-width="${large ? 2.2 : 1.4}"/>`,
+          `<text x="${sx}" y="${topSymbolY + (large ? 4 : 2.6)}" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="${large ? (displayNote.length > 2 ? 9.5 : 11) : displayNote.length > 2 ? 5.6 : 6.8}">${displayNote}</text>`
+        );
+      } else {
+        // Nota pisada en traste
+        const cy = yDotRow(fret);
+        const displayNote = formatNote(noteEs);
+        const fillCol = isRoot ? "#2563eb" : "#14110f";
+        const strokeCol = isRoot ? "#93c5fd" : "rgba(255,255,255,0.68)";
+        parts.push(
+          `<circle class="svg-note-circle" cx="${sx}" cy="${cy}" r="${dotRadius}" fill="${fillCol}" stroke="${strokeCol}" stroke-width="${large ? 2 : 1.2}"/>`,
+          `<text x="${sx}" y="${cy + (large ? 4.2 : 2.6)}" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="${large ? (displayNote.length > 2 ? 10 : 12) : displayNote.length > 2 ? 5.8 : 7.2}">${displayNote}</text>`
+        );
+      }
+
+      // Zona interactiva amplia en diagrama grande para tocar la cuerda con facilidad
+      if (large && !isMuted) {
+        parts.push(
+          `<rect class="svg-hit-area" data-pluck-string="${s}" data-pluck-fret="${fret}" x="${sx - stringStep * 0.45}" y="${topPad - 36}" width="${stringStep * 0.9}" height="${gridH + 44}" fill="transparent"/>`
+        );
+      }
+
+      parts.push(`</g>`);
+    }
+
+    parts.push(`</svg>`);
+    return parts.join("");
+  }
+
+  // =========================================================================
+  // RENDERIZADO SVG DE MÁSTIL COMPLETO (0 - 15 TRASTES)
+  // =========================================================================
+  function renderFullNeckSVG(chord, voicing) {
+    const width = 790;
+    const height = 200;
+    const leftPad = 86;
+    const rightPad = 18;
+    const topPad = 24;
+    const bottomPad = 28;
+    const numFrets = 15;
+
+    const neckW = width - leftPad - rightPad;
+    const neckH = height - topPad - bottomPad;
+    const fretW = neckW / numFrets;
+    const stringH = neckH / 5;
+
+    // En vista horizontal de mástil: arriba 1ª (index 5) y abajo 6ª (index 0), como tablatura
+    const yOfString = (s) => topPad + (5 - s) * stringH;
+    const xOfFretCenter = (f) => (f === 0 ? leftPad - 22 : leftPad + (f - 0.5) * fretW);
+
+    const parts = [];
+    parts.push(
+      `<svg viewBox="0 0 ${width} ${height}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mástil completo de guitarra para ${chord.nameEs} ${voicing.shapeLabel}">`
+    );
+
+    // Madera del mástil
+    parts.push(
+      `<rect x="${leftPad}" y="${topPad - 8}" width="${neckW}" height="${neckH + 16}" rx="6" fill="#2c1b12" stroke="rgba(229,174,102,0.28)" stroke-width="1.2"/>`
+    );
+
+    // Cejuela en traste 0
+    parts.push(
+      `<rect x="${leftPad - 5}" y="${topPad - 8}" width="7" height="${neckH + 16}" rx="2" fill="#f3e8d6"/>`
+    );
+
+    // Trastes e incrustaciones
+    for (let f = 1; f <= numFrets; f++) {
+      const fx = leftPad + f * fretW;
+      parts.push(
+        `<line x1="${fx}" y1="${topPad - 8}" x2="${fx}" y2="${topPad + neckH + 8}" stroke="rgba(225,208,188,0.36)" stroke-width="1.6"/>`
+      );
+      const cx = xOfFretCenter(f);
+      if ([3, 5, 7, 9, 15].includes(f)) {
+        parts.push(`<circle cx="${cx}" cy="${topPad + neckH / 2}" r="4.8" fill="rgba(248,241,231,0.18)"/>`);
+      } else if (f === 12) {
+        parts.push(
+          `<circle cx="${cx}" cy="${topPad + neckH * 0.3}" r="4.5" fill="rgba(248,241,231,0.22)"/>`,
+          `<circle cx="${cx}" cy="${topPad + neckH * 0.7}" r="4.5" fill="rgba(248,241,231,0.22)"/>`
+        );
+      }
+      parts.push(
+        `<text x="${cx}" y="${height - 7}" text-anchor="middle" fill="${[3, 5, 7, 9, 12, 15].includes(f) ? "#f7be6d" : "#9b8875"}" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600">${f}</text>`
+      );
+    }
+
+    // Resaltado suave de la zona CAGED del acorde activo
+    const activeFrets = voicing.frets.filter((f) => f !== null && f > 0);
+    if (activeFrets.length > 0) {
+      const minF = Math.min(...activeFrets);
+      const maxF = Math.max(...activeFrets);
+      const zx = leftPad + (minF - 1) * fretW + 2;
+      const zw = (maxF - minF + 1) * fretW - 4;
+      parts.push(
+        `<rect x="${zx}" y="${topPad - 6}" width="${zw}" height="${neckH + 12}" rx="6" fill="rgba(229,161,69,0.11)" stroke="rgba(229,161,69,0.35)" stroke-dasharray="4 3" stroke-width="1"/>`
+      );
+    }
+
+    // Cuerdas + notas
+    for (let s = 0; s < 6; s++) {
+      const sy = yOfString(s);
+      const fret = voicing.frets[s];
+      const noteEs = voicing.notes[s];
+      const info = DATA.STRINGS_INFO[s];
+      const isMuted = fret === null;
+      const isRoot = noteEs && DATA.NOTE_SEMITONE[noteEs] === chord.rootPitch;
+      const strokeW = 2.6 - s * 0.28;
+      const strColor = isMuted ? "rgba(255,255,255,0.15)" : s < 3 ? "#d4985a" : "#e5dcd2";
+
+      // Etiqueta cuerda a la izquierda
+      parts.push(
+        `<text x="8" y="${sy + 3.5}" fill="#cbbba8" font-size="10" font-weight="700">${info.number}ª ${formatNote(info.nameEs)}</text>`
+      );
+
+      parts.push(`<g class="svg-string-group" data-string-idx="${s}">`);
+      parts.push(
+        `<line class="svg-string-line" x1="${leftPad}" y1="${sy}" x2="${leftPad + neckW}" y2="${sy}" stroke="${strColor}" stroke-width="${strokeW.toFixed(2)}"/>`
+      );
+
+      if (isMuted) {
+        parts.push(
+          `<text x="${leftPad - 22}" y="${sy + 4.5}" text-anchor="middle" fill="#f87171" font-weight="800" font-size="14">×</text>`
+        );
+      } else {
+        const cx = xOfFretCenter(fret);
+        const label = formatNote(noteEs);
+        const fillCol = isRoot ? "#2563eb" : "#14110f";
+        const strokeCol = isRoot ? "#93c5fd" : "#f8f1e7";
+        parts.push(
+          `<circle class="svg-note-circle svg-hit-area" data-pluck-string="${s}" data-pluck-fret="${fret}" cx="${cx}" cy="${sy}" r="11" fill="${fillCol}" stroke="${strokeCol}" stroke-width="1.8"/>`,
+          `<text class="svg-hit-area" data-pluck-string="${s}" data-pluck-fret="${fret}" x="${cx}" y="${sy + 3.5}" text-anchor="middle" fill="#ffffff" font-size="${label.length > 2 ? 7.8 : 9.5}" font-weight="700">${label}</text>`
+        );
+      }
+      parts.push(`</g>`);
+    }
+
+    parts.push(`</svg>`);
+    return parts.join("");
+  }
+
+  // =========================================================================
+  // RENDERIZADO DEL DICCIONARIO Y FILTROS
+  // =========================================================================
+  function renderRootChips() {
+    els.rootFilterChips.innerHTML = ROOT_FILTERS.map((rf) => {
+      const label = state.notation === "en" ? rf.labelEn : rf.labelEs;
+      const active = state.rootPitchFilter === rf.pitch ? "active" : "";
+      return `<button type="button" class="mini-chip ${active}" data-root-pitch="${rf.pitch === null ? "all" : rf.pitch}">${label}</button>`;
+    }).join("");
+  }
+
+  function matchesSearch(chord, q) {
+    if (!q) return true;
+    const norm = q.trim().toLowerCase();
+    if (!norm) return true;
+    const hay = [
+      chord.nameEs,
+      chord.altEs || "",
+      chord.nameEn,
+      chord.altEn || "",
+      chord.chordNotesEs.join(" "),
+      ...chord.voicings.filter(Boolean).map((v) => `${v.shapeLabel} ${v.fretsStr}`)
+    ]
+      .join(" ")
+      .toLowerCase();
+    return hay.includes(norm);
+  }
+
+  function renderDictionary() {
+    const filteredSections = [];
+    let visibleChordCount = 0;
+
+    DATA.SECTIONS.forEach((section) => {
+      if (state.sectionFilter !== "all" && state.sectionFilter !== section.id) return;
+
+      const chordsInSec = DATA.CHORDS.filter((chord) => {
+        if (chord.sectionId !== section.id) return false;
+        if (state.rootPitchFilter !== null && chord.rootPitch !== state.rootPitchFilter) return false;
+        if (!matchesSearch(chord, state.searchQuery)) return false;
+        if (state.shapeFilter !== "all") {
+          const hasShape = chord.voicings.some((v) => v && matchesShapeFilter(v, state.shapeFilter));
+          if (!hasShape) return false;
+        }
+        return true;
+      });
+
+      if (chordsInSec.length > 0) {
+        visibleChordCount += chordsInSec.length;
+        filteredSections.push({ section, chords: chordsInSec });
+      }
+    });
+
+    els.resultsCounter.textContent = `${visibleChordCount} ${visibleChordCount === 1 ? "acorde" : "acordes"}`;
+
+    if (filteredSections.length === 0) {
+      els.dictionaryContainer.innerHTML = `
+        <div class="empty-state">
+          <h3>No encontramos acordes con esos filtros</h3>
+          <p>Prueba limpiar la búsqueda o seleccionar "Todos" en los apartados.</p>
+          <button type="button" class="btn-outline" id="resetFiltersBtn">Restablecer filtros</button>
+        </div>
+      `;
+      const resetBtn = document.getElementById("resetFiltersBtn");
+      if (resetBtn) {
+        resetBtn.addEventListener("click", resetAllFilters);
+      }
+      return;
+    }
+
+    const html = filteredSections
+      .map(({ section, chords }) => {
+        const rowsHtml = chords
+          .map((chord) => {
+            const names = getChordDisplayName(chord);
+            const notesText = chord.chordNotesEs.map(formatNoteDetailed).join(" · ");
+            const firstIdx = chord.voicings.findIndex(Boolean);
+
+            const voicingsHtml = chord.voicings
+              .map((voicing, vIdx) => {
+                if (!voicing) {
+                  if (state.shapeFilter !== "all") return "";
+                  return `<div class="voicing-empty" title="Sin alternativa incluida">—</div>`;
+                }
+                if (state.shapeFilter !== "all" && !matchesShapeFilter(voicing, state.shapeFilter)) {
+                  return "";
+                }
+                const isActive = state.selectedChordId === chord.id && state.selectedVoicingIdx === vIdx;
+                const miniShapeLabel = voicing.shapeKey === "Alt" ? "Alt." : voicing.shapeLabel;
+                return `
+                  <div class="voicing-card ${isActive ? "active" : ""}" data-chord-id="${chord.id}" data-voicing-idx="${vIdx}" role="button" tabindex="0" aria-label="${names.main} ${voicing.shapeLabel}">
+                    <div class="voicing-card-head">
+                      <span class="voicing-shape-name" title="${voicing.shapeLabel}">${miniShapeLabel}</span>
+                      <div class="voicing-mini-actions">
+                        <button type="button" class="mini-icon-btn" data-action="add-prog" data-chord-id="${chord.id}" data-voicing-idx="${vIdx}" title="Añadir a progresión">+</button>
+                        <button type="button" class="mini-icon-btn" data-action="play-only" data-chord-id="${chord.id}" data-voicing-idx="${vIdx}" title="Escuchar acorde">🔊</button>
+                      </div>
+                    </div>
+                    <div class="voicing-svg-box">
+                      ${renderChordDiagramSVG(chord, voicing, { large: false })}
+                    </div>
+                    <code class="voicing-frets-code">${voicing.fretsStr}</code>
+                  </div>
+                `;
+              })
+              .join("");
+
+            return `
+              <article class="chord-row-card" id="chord-${chord.id}">
+                <div class="chord-row-meta">
+                  <div>
+                    <h3 class="chord-row-title">${names.main}</h3>
+                    <span class="chord-row-cipher">${names.sub}</span>
+                    <p class="chord-row-notes">${notesText}</p>
+                  </div>
+                  <button type="button" class="btn-quick-hear" data-action="hear-default" data-chord-id="${chord.id}" data-voicing-idx="${firstIdx}">
+                    ▶ Escuchar
+                  </button>
+                </div>
+                <div class="voicings-grid">
+                  ${voicingsHtml}
+                </div>
+              </article>
+            `;
+          })
+          .join("");
+
+        return `
+          <section class="chord-section" aria-labelledby="sec-${section.id}">
+            <div class="section-banner">
+              <div>
+                <h2 id="sec-${section.id}">${section.title}</h2>
+                <p>${section.subtitle}</p>
+              </div>
+              <span class="section-formula" title="${section.formulaDesc}">Fórmula: ${section.formula}</span>
+            </div>
+            ${rowsHtml}
+          </section>
+        `;
+      })
+      .join("");
+
+    els.dictionaryContainer.innerHTML = html;
+  }
+
+  function matchesShapeFilter(voicing, shapeFilter) {
+    if (shapeFilter === "all") return true;
+    if (shapeFilter === "Alt") return voicing.shapeKey === "Alt";
+    // C coincide con C, Cm, C7; A coincide con A, Am, A7, etc.
+    return voicing.shapeKey.startsWith(shapeFilter);
+  }
+
+  function resetAllFilters() {
+    state.sectionFilter = "all";
+    state.rootPitchFilter = null;
+    state.shapeFilter = "all";
+    state.searchQuery = "";
+    els.searchInput.value = "";
+    els.clearSearchBtn.classList.add("hidden");
+    syncFilterChipActiveStates();
+    renderRootChips();
+    renderDictionary();
+  }
+
+  function syncFilterChipActiveStates() {
+    els.sectionTabs.querySelectorAll(".filter-chip").forEach((btn) => {
+      btn.classList.toggle("active", btn.dataset.section === state.sectionFilter);
+    });
+    els.shapeFilterChips.querySelectorAll(".mini-chip").forEach((btn) => {
+      btn.classList.toggle("active", btn.dataset.shape === state.shapeFilter);
+    });
+  }
+
+  // =========================================================================
+  // ESCENARIO INTERACTIVO DE GUITARRA
+  // =========================================================================
+  function renderStage() {
+    const { chord, voicing } = getActiveSelection();
+    const section = getSectionById(chord.sectionId);
+    const names = getChordDisplayName(chord);
+
+    els.stageShapePill.textContent = voicing.shapeLabel;
+    els.stageQualityPill.textContent = `${section.shortTitle} (${section.formula})`;
+    els.stageChordName.innerHTML = `${names.main} <span class="en-sub">${names.sub}</span>`;
+    els.stageChordNotes.textContent = `Notas del acorde: ${chord.chordNotesEs.map(formatNoteDetailed).join(" · ")}`;
+    els.stageFretsCode.textContent = voicing.fretsStr;
+
+    // Mobile bar summary
+    els.mobileChordTitle.textContent = `${names.main} · ${voicing.shapeLabel}`;
+    els.mobileChordFrets.textContent = `${voicing.fretsStr} · Abrir mástil ▲`;
+
+    // Diagrama o Mástil Completo
+    els.interactiveDiagramContainer.innerHTML = renderChordDiagramSVG(chord, voicing, { large: true });
+    els.fullNeckContainer.innerHTML = renderFullNeckSVG(chord, voicing);
+
+    if (state.stageView === "diagram") {
+      els.interactiveDiagramContainer.classList.remove("hidden");
+      els.fullNeckContainer.classList.add("hidden");
+    } else {
+      els.interactiveDiagramContainer.classList.add("hidden");
+      els.fullNeckContainer.classList.remove("hidden");
+    }
+
+    // Desglose cuerda por cuerda
+    els.stringBreakdownPills.innerHTML = DATA.STRINGS_INFO.map((info, sIdx) => {
+      const fret = voicing.frets[sIdx];
+      const noteEs = voicing.notes[sIdx];
+      const isMuted = fret === null;
+      const isRoot = noteEs && DATA.NOTE_SEMITONE[noteEs] === chord.rootPitch;
+      return `
+        <button
+          type="button"
+          class="string-pill-btn ${isRoot ? "is-root" : ""}"
+          data-pill-string="${sIdx}"
+          data-pill-fret="${isMuted ? "" : fret}"
+          ${isMuted ? "disabled" : ""}
+          title="${isMuted ? `${info.label}: No tocar` : `${info.label} — Traste ${fret} (${formatNoteDetailed(noteEs)})`}"
+        >
+          <span class="sp-num">${info.number}ª</span>
+          <span class="sp-note">${isMuted ? "×" : formatNote(noteEs)}</span>
+          <span class="sp-fret">${isMuted ? "mute" : fret === 0 ? "aire" : `tr.${fret}`}</span>
+        </button>
+      `;
+    }).join("");
+
+    // Switcher rápido entre formas CAGED del mismo acorde
+    els.stageVoicingTabs.innerHTML = chord.voicings
+      .map((v, idx) => {
+        if (!v) return "";
+        const active = idx === state.selectedVoicingIdx ? "active" : "";
+        return `<button type="button" class="caged-mini-tab ${active}" data-switch-voicing="${idx}">${v.shapeLabel}</button>`;
+      })
+      .join("");
+
+    // Nota teórica especial (ej. Reb7)
+    if (chord.noteTip) {
+      els.stageTipBox.textContent = `💡 ${chord.noteTip}`;
+      els.stageTipBox.classList.remove("hidden");
+    } else if (voicing.shapeKey === "C7") {
+      els.stageTipBox.textContent = "💡 En la forma C7 se omite la quinta. Es una digitación habitual y el acorde sigue siendo correcto.";
+      els.stageTipBox.classList.remove("hidden");
+    } else {
+      els.stageTipBox.classList.add("hidden");
+    }
+  }
+
+  function triggerStringVibration(stringIdx) {
+    const containers = [els.interactiveDiagramContainer, els.fullNeckContainer];
+    containers.forEach((container) => {
+      container.querySelectorAll(`.svg-string-group[data-string-idx="${stringIdx}"]`).forEach((g) => {
+        g.classList.remove("vibrating");
+        void g.getBoundingClientRect(); // reinicia animación CSS
+        g.classList.add("vibrating");
+      });
+    });
+  }
+
+  function playActiveChord(mode = "down") {
+    const { chord, voicing } = getActiveSelection();
+    audio.playChord(voicing.frets, {
+      mode,
+      onStringPlay: (sIdx, fret) => {
+        triggerStringVibration(sIdx);
+        const noteEs = voicing.notes[sIdx];
+        const sInfo = DATA.STRINGS_INFO[sIdx];
+        if (noteEs) {
+          els.pluckFeedback.textContent = `${sInfo.number}ª cuerda · Traste ${fret === 0 ? "al aire" : fret} → ${formatNoteDetailed(noteEs)}`;
+        }
+      }
+    });
+
+    // Destacar brevemente tarjeta activa en diccionario
+    const card = els.dictionaryContainer.querySelector(
+      `.voicing-card[data-chord-id="${chord.id}"][data-voicing-idx="${state.selectedVoicingIdx}"]`
+    );
+    if (card) {
+      card.classList.add("playing");
+      setTimeout(() => card.classList.remove("playing"), 550);
+    }
+  }
+
+  function pluckSingleNote(stringIdx, fret) {
+    if (fret === null || fret === undefined || fret === "") return;
+    const fNum = parseInt(fret, 10);
+    audio.pluckString(stringIdx, fNum, 0.56, 0);
+    triggerStringVibration(stringIdx);
+    const { voicing } = getActiveSelection();
+    const sInfo = DATA.STRINGS_INFO[stringIdx];
+    const noteEs = voicing.notes[stringIdx] || sInfo.nameEs;
+    els.pluckFeedback.textContent = `Cuerda individual: ${sInfo.label} · Traste ${fNum === 0 ? "al aire" : fNum} → ${formatNoteDetailed(noteEs)}`;
+  }
+
+  function selectVoicing(chordId, voicingIdx, autoPlay = true) {
+    state.selectedChordId = chordId;
+    state.selectedVoicingIdx = voicingIdx;
+    renderStage();
+
+    // Actualizar clase .active en tarjetas sin reconstruir todo el DOM del diccionario
+    els.dictionaryContainer.querySelectorAll(".voicing-card.active").forEach((c) => c.classList.remove("active"));
+    const target = els.dictionaryContainer.querySelector(
+      `.voicing-card[data-chord-id="${chordId}"][data-voicing-idx="${voicingIdx}"]`
+    );
+    if (target) target.classList.add("active");
+
+    if (autoPlay) {
+      playActiveChord("down");
+    }
+  }
+
+  // =========================================================================
+  // AFINADOR DE REFERENCIA (E-A-D-G-B-E)
+  // =========================================================================
+  function renderTuner() {
+    els.tunerStringsGrid.innerHTML = DATA.STRINGS_INFO.map((s, idx) => {
+      const noteDisplay = state.notation === "en" ? s.nameEn : state.notation === "both" ? `${s.nameEs} (${s.nameEn})` : s.nameEs;
+      return `
+        <button type="button" class="tuner-string-btn" data-tuner-string="${idx}">
+          <span class="ts-num">${s.number}ª cuerda · ${s.number >= 4 ? "Grave" : "Aguda"}</span>
+          <strong class="ts-note">${noteDisplay}</strong>
+          <span class="ts-hz">${s.freq.toFixed(1)} Hz</span>
+        </button>
+      `;
+    }).join("");
+  }
+
+  // =========================================================================
+  // PRACTICADOR DE PROGRESIONES
+  // =========================================================================
+  function initProgression() {
+    loadPreset(DATA.PROGRESSION_PRESETS[0], false);
+    els.presetChips.innerHTML = DATA.PROGRESSION_PRESETS.map(
+      (p, idx) => `<button type="button" class="preset-chip" data-preset-idx="${idx}">${p.name} <small>(${p.tag})</small></button>`
+    ).join("");
+  }
+
+  function loadPreset(preset, autoStart = false) {
+    stopProgression();
+    state.progression = preset.items.map((it) => ({ ...it }));
+    state.bpm = preset.bpm;
+    els.bpmSlider.value = preset.bpm;
+    els.bpmValue.textContent = preset.bpm;
+    renderProgression();
+    if (autoStart) startProgression();
+  }
+
+  function addToProgression(chordId, voicingIdx) {
+    state.progression.push({ chordId, voicingIdx });
+    renderProgression();
+  }
+
+  function renderProgression() {
+    els.progressionBadge.textContent = state.progression.length;
+    if (state.progression.length === 0) {
+      els.progressionSequence.innerHTML = `<p style="grid-column:1/-1;color:var(--text-muted);margin:auto;">Añade acordes pulsando <strong>+</strong> en cualquier diagrama o elige una progresión arriba.</p>`;
+      return;
+    }
+
+    els.progressionSequence.innerHTML = state.progression
+      .map((item, idx) => {
+        const chord = getChordById(item.chordId);
+        const voicing = chord.voicings[item.voicingIdx] || chord.voicings.find(Boolean);
+        const names = getChordDisplayName(chord);
+        const isCurrent = state.progPlaying && idx === state.progStepIdx;
+        return `
+          <div class="prog-item-card ${isCurrent ? "current-beat" : ""}" data-prog-idx="${idx}">
+            <button type="button" class="prog-item-remove" data-remove-prog="${idx}" aria-label="Quitar acorde">✕</button>
+            <strong>${names.main}</strong>
+            <span>${voicing.shapeLabel}</span>
+            <code>${voicing.fretsStr}</code>
+          </div>
+        `;
+      })
+      .join("");
+  }
+
+  function startProgression() {
+    if (state.progression.length === 0) return;
+    stopProgression();
+    state.progPlaying = true;
+    state.progStepIdx = 0;
+    els.progPlayToggleBtn.textContent = "⏹ Detener Loop";
+    scheduleNextBar();
+  }
+
+  function stopProgression() {
+    state.progPlaying = false;
+    if (state.progTimer) clearTimeout(state.progTimer);
+    state.progTimer = null;
+    while (state.progTimers.length) clearTimeout(state.progTimers.pop());
+    els.progPlayToggleBtn.textContent = "▶ Reproducir Loop";
+    renderProgression();
+  }
+
+  function scheduleNextBar() {
+    if (!state.progPlaying || state.progression.length === 0) return;
+
+    const item = state.progression[state.progStepIdx];
+    const chord = getChordById(item.chordId);
+    const voicing = chord.voicings[item.voicingIdx] || chord.voicings.find(Boolean);
+
+    // Sincronizar visor de escenario con el acorde que está sonando
+    state.selectedChordId = chord.id;
+    state.selectedVoicingIdx = item.voicingIdx;
+    renderStage();
+    renderProgression();
+
+    const beatMs = (60 / state.bpm) * 1000;
+    const barMs = beatMs * 4;
+
+    if (state.rhythm === "single") {
+      audio.playChord(voicing.frets, { mode: "down", onStringPlay: triggerStringVibration });
+    } else if (state.rhythm === "arp") {
+      audio.playChord(voicing.frets, { mode: "arpeggio", speed: "normal", onStringPlay: triggerStringVibration });
+    } else {
+      // Patrón Balada en 4/4: ↓ (t=0), ↓ (t=1 beat), ↑ (t=1.5), ↑ (t=2.5), ↓ (t=3), ↑ (t=3.5)
+      const pattern = [
+        { offset: 0, mode: "down" },
+        { offset: beatMs * 1, mode: "down" },
+        { offset: beatMs * 1.5, mode: "up" },
+        { offset: beatMs * 2.5, mode: "up" },
+        { offset: beatMs * 3, mode: "down" },
+        { offset: beatMs * 3.5, mode: "up" }
+      ];
+      pattern.forEach((hit) => {
+        const t = setTimeout(() => {
+          if (!state.progPlaying) return;
+          audio.playChord(voicing.frets, { mode: hit.mode, speed: "fast", onStringPlay: triggerStringVibration });
+        }, hit.offset);
+        state.progTimers.push(t);
+      });
+    }
+
+    state.progTimer = setTimeout(() => {
+      if (!state.progPlaying) return;
+      state.progStepIdx = (state.progStepIdx + 1) % state.progression.length;
+      scheduleNextBar();
+    }, barMs);
+  }
+
+  // =========================================================================
+  // EVENTOS E INTERACCIÓN
+  // =========================================================================
+  function bindEvents() {
+    // Desbloquear Web Audio API en el primer gesto del usuario (móvil/PC)
+    const unlockAudio = () => {
+      audio.ensureContext();
+    };
+    window.addEventListener("pointerdown", unlockAudio, { once: true, passive: true });
+
+    // Notación
+    els.notationToggle.addEventListener("click", (e) => {
+      const btn = e.target.closest("button[data-notation]");
+      if (!btn) return;
+      state.notation = btn.dataset.notation;
+      els.notationToggle.querySelectorAll("button").forEach((b) => b.classList.toggle("active", b === btn));
+      renderRootChips();
+      renderDictionary();
+      renderStage();
+      renderTuner();
+      renderProgression();
+    });
+
+    // Tono de guitarra
+    els.toneToggle.addEventListener("click", (e) => {
+      const btn = e.target.closest("button[data-tone]");
+      if (!btn) return;
+      audio.setTone(btn.dataset.tone);
+      els.toneToggle.querySelectorAll("button").forEach((b) => b.classList.toggle("active", b === btn));
+      playActiveChord("down");
+    });
+
+    // Búsqueda
+    els.searchInput.addEventListener("input", () => {
+      state.searchQuery = els.searchInput.value;
+      els.clearSearchBtn.classList.toggle("hidden", !state.searchQuery);
+      renderDictionary();
+    });
+
+    els.clearSearchBtn.addEventListener("click", () => {
+      state.searchQuery = "";
+      els.searchInput.value = "";
+      els.clearSearchBtn.classList.add("hidden");
+      renderDictionary();
+      els.searchInput.focus();
+    });
+
+    // Tabs de Apartados
+    els.sectionTabs.addEventListener("click", (e) => {
+      const btn = e.target.closest("button[data-section]");
+      if (!btn) return;
+      state.sectionFilter = btn.dataset.section;
+      syncFilterChipActiveStates();
+      renderDictionary();
+    });
+
+    // Filtro Nota Raíz
+    els.rootFilterChips.addEventListener("click", (e) => {
+      const btn = e.target.closest("button[data-root-pitch]");
+      if (!btn) return;
+      const val = btn.dataset.rootPitch;
+      state.rootPitchFilter = val === "all" ? null : parseInt(val, 10);
+      renderRootChips();
+      renderDictionary();
+    });
+
+    // Filtro Forma CAGED
+    els.shapeFilterChips.addEventListener("click", (e) => {
+      const btn = e.target.closest("button[data-shape]");
+      if (!btn) return;
+      state.shapeFilter = btn.dataset.shape;
+      syncFilterChipActiveStates();
+      renderDictionary();
+    });
+
+    // Clics en el Diccionario
+    els.dictionaryContainer.addEventListener("click", (e) => {
+      const actionBtn = e.target.closest("[data-action]");
+      if (actionBtn) {
+        e.stopPropagation();
+        const chordId = actionBtn.dataset.chordId;
+        const vIdx = parseInt(actionBtn.dataset.voicingIdx, 10);
+        const action = actionBtn.dataset.action;
+
+        if (action === "add-prog") {
+          addToProgression(chordId, vIdx);
+          actionBtn.textContent = "✓";
+          setTimeout(() => {
+            actionBtn.textContent = "+";
+          }, 700);
+          return;
+        }
+        if (action === "play-only" || action === "hear-default") {
+          selectVoicing(chordId, vIdx, true);
+          return;
+        }
+      }
+
+      const card = e.target.closest(".voicing-card");
+      if (card) {
+        const chordId = card.dataset.chordId;
+        const vIdx = parseInt(card.dataset.voicingIdx, 10);
+        selectVoicing(chordId, vIdx, true);
+      }
+    });
+
+    els.dictionaryContainer.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        const card = e.target.closest(".voicing-card");
+        if (card) {
+          e.preventDefault();
+          selectVoicing(card.dataset.chordId, parseInt(card.dataset.voicingIdx, 10), true);
+        }
+      }
+    });
+
+    // Escenario: Cambio de vista Diagrama vs Mástil
+    els.stageViewToggle.addEventListener("click", (e) => {
+      const btn = e.target.closest("button[data-view]");
+      if (!btn) return;
+      state.stageView = btn.dataset.view;
+      els.stageViewToggle.querySelectorAll("button").forEach((b) => b.classList.toggle("active", b === btn));
+      renderStage();
+    });
+
+    // Tocar cuerdas individuales en el diagrama grande o mástil completo
+    const handleSvgPluck = (e) => {
+      const hit = e.target.closest("[data-pluck-string]");
+      if (!hit) return;
+      const sIdx = parseInt(hit.dataset.pluckString, 10);
+      const fret = hit.dataset.pluckFret;
+      pluckSingleNote(sIdx, fret);
+    };
+    els.interactiveDiagramContainer.addEventListener("click", handleSvgPluck);
+    els.fullNeckContainer.addEventListener("click", handleSvgPluck);
+
+    // Tocar cuerdas individuales desde las pastillas inferiores
+    els.stringBreakdownPills.addEventListener("click", (e) => {
+      const pill = e.target.closest("button[data-pill-string]");
+      if (!pill || pill.disabled) return;
+      pluckSingleNote(parseInt(pill.dataset.pillString, 10), pill.dataset.pillFret);
+    });
+
+    // Cambiar entre formas CAGED en el escenario
+    els.stageVoicingTabs.addEventListener("click", (e) => {
+      const tab = e.target.closest("button[data-switch-voicing]");
+      if (!tab) return;
+      selectVoicing(state.selectedChordId, parseInt(tab.dataset.switchVoicing, 10), true);
+    });
+
+    // Añadir a progresión desde escenario
+    els.stageAddProgBtn.addEventListener("click", () => {
+      addToProgression(state.selectedChordId, state.selectedVoicingIdx);
+      els.stageAddProgBtn.textContent = "✓ Añadido";
+      setTimeout(() => {
+        els.stageAddProgBtn.textContent = "+ Añadir a progresión";
+      }, 900);
+    });
+
+    // Botones de reproducción
+    els.btnStrumDown.addEventListener("click", () => playActiveChord("down"));
+    els.btnStrumUp.addEventListener("click", () => playActiveChord("up"));
+    els.btnArpeggio.addEventListener("click", () => playActiveChord("arpeggio"));
+    els.btnMuteStrings.addEventListener("click", () => {
+      audio.dampAll(0.03);
+      els.pluckFeedback.textContent = "Cuerdas silenciadas";
+    });
+
+    els.speedToggle.addEventListener("click", (e) => {
+      const btn = e.target.closest("button[data-speed]");
+      if (!btn) return;
+      audio.setStrumSpeed(btn.dataset.speed);
+      els.speedToggle.querySelectorAll("button").forEach((b) => b.classList.toggle("active", b === btn));
+    });
+
+    els.volumeSlider.addEventListener("input", () => {
+      audio.setVolume(parseInt(els.volumeSlider.value, 10) / 100);
+    });
+
+    // Barra móvil y drawer
+    els.mobileExpandStageBtn.addEventListener("click", () => {
+      els.guitarStage.classList.add("mobile-open");
+    });
+    els.closeStageBtn.addEventListener("click", () => {
+      els.guitarStage.classList.remove("mobile-open");
+    });
+    els.stageMobileBackdrop.addEventListener("click", () => {
+      els.guitarStage.classList.remove("mobile-open");
+    });
+    els.mobileStrumBtn.addEventListener("click", () => playActiveChord("down"));
+    els.mobileArpBtn.addEventListener("click", () => playActiveChord("arpeggio"));
+
+    // Modal Afinador
+    els.openTunerBtn.addEventListener("click", () => {
+      renderTuner();
+      els.tunerModal.classList.remove("hidden");
+    });
+    els.closeTunerBtn.addEventListener("click", () => els.tunerModal.classList.add("hidden"));
+    els.tunerModal.addEventListener("click", (e) => {
+      if (e.target === els.tunerModal) els.tunerModal.classList.add("hidden");
+    });
+    els.tunerStringsGrid.addEventListener("click", (e) => {
+      const btn = e.target.closest("button[data-tuner-string]");
+      if (!btn) return;
+      const sIdx = parseInt(btn.dataset.tunerString, 10);
+      audio.pluckString(sIdx, 0, 0.6, 0);
+      els.tunerStringsGrid.querySelectorAll("button").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+    });
+    els.tunerPlayAllBtn.addEventListener("click", () => {
+      audio.playChord([0, 0, 0, 0, 0, 0], {
+        mode: "arpeggio",
+        speed: "slow",
+        onStringPlay: (sIdx) => {
+          els.tunerStringsGrid.querySelectorAll("button").forEach((b) => {
+            b.classList.toggle("active", parseInt(b.dataset.tunerString, 10) === sIdx);
+          });
+        }
+      });
+    });
+    els.tunerStopBtn.addEventListener("click", () => audio.dampAll(0.03));
+
+    // Modal Progresiones
+    els.openProgressionBtn.addEventListener("click", () => {
+      renderProgression();
+      els.progressionModal.classList.remove("hidden");
+    });
+    els.closeProgressionBtn.addEventListener("click", () => {
+      stopProgression();
+      els.progressionModal.classList.add("hidden");
+    });
+    els.progressionModal.addEventListener("click", (e) => {
+      if (e.target === els.progressionModal) {
+        stopProgression();
+        els.progressionModal.classList.add("hidden");
+      }
+    });
+    els.presetChips.addEventListener("click", (e) => {
+      const btn = e.target.closest("button[data-preset-idx]");
+      if (!btn) return;
+      loadPreset(DATA.PROGRESSION_PRESETS[parseInt(btn.dataset.presetIdx, 10)], true);
+    });
+    els.progressionSequence.addEventListener("click", (e) => {
+      const rm = e.target.closest("button[data-remove-prog]");
+      if (rm) {
+        e.stopPropagation();
+        state.progression.splice(parseInt(rm.dataset.removeProg, 10), 1);
+        if (state.progression.length === 0) stopProgression();
+        renderProgression();
+        return;
+      }
+      const card = e.target.closest(".prog-item-card");
+      if (card) {
+        const idx = parseInt(card.dataset.progIdx, 10);
+        const it = state.progression[idx];
+        if (it) selectVoicing(it.chordId, it.voicingIdx, true);
+      }
+    });
+    els.progPlayToggleBtn.addEventListener("click", () => {
+      if (state.progPlaying) stopProgression();
+      else startProgression();
+    });
+    els.progClearBtn.addEventListener("click", () => {
+      stopProgression();
+      state.progression = [];
+      renderProgression();
+    });
+    els.progRhythmSelect.addEventListener("change", () => {
+      state.rhythm = els.progRhythmSelect.value;
+    });
+    els.bpmSlider.addEventListener("input", () => {
+      state.bpm = parseInt(els.bpmSlider.value, 10);
+      els.bpmValue.textContent = state.bpm;
+    });
+
+    // Atajos de teclado en PC
+    document.addEventListener("keydown", (e) => {
+      if (document.activeElement && ["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement.tagName)) return;
+      if (e.key === "Escape") {
+        els.guitarStage.classList.remove("mobile-open");
+        els.tunerModal.classList.add("hidden");
+        if (!els.progressionModal.classList.contains("hidden")) {
+          stopProgression();
+          els.progressionModal.classList.add("hidden");
+        }
+      } else if (e.code === "Space") {
+        e.preventDefault();
+        playActiveChord("down");
+      } else if (e.key.toLowerCase() === "a") {
+        playActiveChord("arpeggio");
+      } else if (e.key.toLowerCase() === "m") {
+        audio.dampAll(0.03);
+      }
+    });
+  }
+
+  function renderGuideTips() {
+    els.guideTipsList.innerHTML = DATA.GUIDE_TIPS.map((t) => `<li>${t}</li>`).join("");
+  }
+
+  // =========================================================================
+  // INICIALIZACIÓN
+  // =========================================================================
+  function syncHeaderHeight() {
+    const header = document.querySelector(".site-header");
+    if (header) {
+      document.documentElement.style.setProperty("--header-height", `${header.offsetHeight}px`);
+    }
+  }
+
+  function init() {
+    cacheElements();
+    syncHeaderHeight();
+    if (window.ResizeObserver) {
+      const header = document.querySelector(".site-header");
+      if (header) new ResizeObserver(syncHeaderHeight).observe(header);
+    }
+    window.addEventListener("resize", syncHeaderHeight, { passive: true });
+    renderRootChips();
+    renderGuideTips();
+    renderDictionary();
+    renderStage();
+    renderTuner();
+    initProgression();
+    bindEvents();
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+})(window);
+
+  </script>
+</body>
+</html>
